@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-30T07:11:08+00:00",
+ "updated": "2026-11-30T12:15:58+00:00",
  "dates": [
   {
    "date": "2026-11-30",
    "counts": {
     "STRONGLY_AHEAD": 1,
-    "AHEAD": 5,
+    "AHEAD": 6,
     "MIXED": 0,
     "BELOW": 1,
-    "buys": 5
+    "buys": 7
    }
   },
   {
