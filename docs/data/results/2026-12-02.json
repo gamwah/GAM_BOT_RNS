@@ -391,6 +391,93 @@
    ],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9904784",
+   "time": "02 Dec 2026 09:00 AM",
+   "company": "CloudCoco Group",
+   "ticker": "CLCO",
+   "headline": "Year End Trading Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/cloudcoco-group--clco/year-end-trading-update-/9904784",
+   "classification": "AHEAD",
+   "confidence": "high",
+   "key_quote": "The Group expects to report higher revenue, improved gross margins and a more than doubling of Trading Group EBITDA for FY26.",
+   "summary": "CloudCoco Group reported trading results ahead of expectations for the year ended 30 September 2026. Revenue increased 2.6% to £8.2m, gross profit rose 23% to £637k with improved margins (7.7% vs 6.5%), and Trading Group EBITDA more than doubled to £173k from £80k. Group EBITDA loss narrowed 32%. The company benefited from Project Brightstar launched in Q4 (contributing 16% of group gross profit despite modest revenue), improved MoreCoCo margins, and strategic focus on higher-quality, higher-margin revenues. Management deliberately reduced low-margin licence revenues in Systems Assurance while protecting profitability through mix improvement.",
+   "metrics_ahead": [
+    "Gross profit growth (23%, well ahead of 2.6% revenue growth)",
+    "Trading Group EBITDA more than doubled",
+    "Gross margins improved substantially (7.7% vs 6.5%)",
+    "EBITDA loss narrowed 32%",
+    "Project Brightstar contributing profitably in Q4 as planned"
+   ],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9905002",
+   "time": "02 Dec 2026 09:44 AM",
+   "company": "Fidelity Special Values",
+   "ticker": "FSV",
+   "headline": "Portfolio Update",
+   "url": "https://www.investegate.co.uk/announcement/prn/fidelity-special-values--fsv/portfolio-update/9905002",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Portfolio Update - as at 30 November 2026, its investments in other listed investment companies",
+   "summary": "This is a routine regulatory announcement pursuant to UK Listing Rule 11.7.8R disclosing the company's holdings in other listed investment companies and investment trusts as at 30 November 2026. The announcement provides portfolio composition data with no reference to performance versus expectations, guidance, or any comparison to forecasts or market expectations.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9905010",
+   "time": "02 Dec 2026 10:00 AM",
+   "company": "Marula Mining PLC",
+   "ticker": "MARU",
+   "headline": "Initial Research Results with JKUAT",
+   "url": "https://www.investegate.co.uk/announcement/rns/marula-mining-plc--maru/initial-research-results-with-jkuat/9905010",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "The initial study provides a constructive technical foundation for further evaluation of an integrated route combining washing, hydrogen peroxide-assisted acid leaching and pH-controlled purification.",
+   "summary": "Marula Mining announced initial bench-scale research results from its collaborative programme with JKUAT on producing high-purity manganese sulphate monohydrate from its Ganze prospect in Kenya. The study achieved positive technical outcomes including improved ore composition through washing (MnO increased from 45.56% to 56.34%), identification of effective leaching conditions (1,150.93 ppm manganese concentration), and near-complete iron removal with preliminary crystal production. However, this is an early-stage research announcement with no comparison to market expectations, analyst forecasts, or guidance. The company presents findings as 'constructive' and establishing 'priorities for further development', but explicitly notes results are preliminary, bench-scale, unverified, and that commercial viability has not been established. No formal guidance has been provided or updated.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9905134",
+   "time": "02 Dec 2026 10:51 AM",
+   "company": "SANCTUARY CAPITAL PLC",
+   "ticker": "71WG",
+   "headline": "Sanctuary Group 2027 Half Year Trading Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/sanctuary-capital-plc--71wg/sanctuary-group-2027-half-year-trading-update/9905134",
+   "classification": "IN_LINE",
+   "confidence": "medium",
+   "key_quote": "We have delivered another solid financial and operational performance for the first half of this financial year, demonstrating the Group's resilience in the face of continuing cost pressures and a continuing uncertain economic environment.",
+   "summary": "Sanctuary Capital delivered solid H1 2027 results broadly in line with expectations. Revenue increased 2.1% to £605.3m with underlying operating surplus up slightly to £113.4m. However, underlying operating surplus margin declined from 19.0% to 18.7%, and key metrics like EBITDA interest cover weakened from 138.9% to 112.0% due to higher interest costs and increased capitalised maintenance. While liquidity improved to 29 months of cash and gearing improved to 51.0%, the company describes performance as 'solid' and 'resilient' rather than outperforming expectations. Operational highlights include improved customer satisfaction (75.5%) and energy efficiency (68.2% EPC rating C+), with 306 new housing starts commenced.",
+   "metrics_ahead": [
+    "Revenue growth £12.6m to £605.3m",
+    "Gearing improved to 51.0% from 53.7%",
+    "Liquidity improved to 29 months from 17 months",
+    "Customer satisfaction with repairs improved to 75.5%",
+    "Homes with EPC rating C and above improved to 68.2%"
+   ],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9905158",
+   "time": "02 Dec 2026 11:01 AM",
+   "company": "Secure Property Development & Investment (DI)",
+   "ticker": "SPDI",
+   "headline": "Company Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/secure-property-development-investment-di---spdi/company-update/9905158",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Upon closing and subject to final determination by the Proposal Trustee of amounts available for distribution, SPDI, as a secured creditor, expects to be able to receive a substantial recovery of its Secured Loans.",
+   "summary": "SPDI provides a company update on secured loans to AdvEn undergoing court-supervised restructuring in Canada. The company is participating in a sale and investment solicitation process as a secured creditor and expects substantial recovery of its loans once a competing bidder completes the process. The update also notes progress on the Arcona Property Fund share distribution to shareholders, which is proceeding slower than originally expected at approximately 50% complete. No financial results, performance metrics, or forward guidance are provided in this announcement, and no comparison to expectations is made.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -407,6 +494,62 @@
    "shares": 144000,
    "price_per_share_gbp": 8.965,
    "total_value_gbp": 1290960.0
+  },
+  {
+   "id": "9904582",
+   "time": "02 Dec 2026 07:10 AM",
+   "company": "Wickes Group",
+   "ticker": "WIX",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/wickes-group--wix/director-pdmr-shareholding/9904582",
+   "director_name": "Octavia Morley",
+   "role": "PDMR",
+   "direction": "buy",
+   "shares": 13000,
+   "price_per_share_gbp": 2.27335,
+   "total_value_gbp": 29553.55
+  },
+  {
+   "id": "9905016",
+   "time": "02 Dec 2026 10:04 AM",
+   "company": "Smith & Nephew",
+   "ticker": "SN.",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/smith-nephew--sn./director-pdmr-shareholding/9905016",
+   "director_name": "Nick Alexos",
+   "role": "Chief Financial Officer",
+   "direction": "other",
+   "shares": 121957,
+   "price_per_share_gbp": 11.5995,
+   "total_value_gbp": 1414518.56
+  },
+  {
+   "id": "9905116",
+   "time": "02 Dec 2026 10:45 AM",
+   "company": "Ondo Insurtech",
+   "ticker": "ONDO",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/ondo-insurtech--ondo/director-pdmr-shareholding/9905116",
+   "director_name": "Craig Foster",
+   "role": "Chief Executive Officer",
+   "direction": "other",
+   "shares": 2631,
+   "price_per_share_gbp": 0.057,
+   "total_value_gbp": 150.07
+  },
+  {
+   "id": "9905207",
+   "time": "02 Dec 2026 11:21 AM",
+   "company": "Costain Group",
+   "ticker": "COST",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/costain-group--cost/director-pdmr-shareholding/9905207",
+   "director_name": "Alexander Vaughan",
+   "role": "Chief Executive Officer",
+   "direction": "other",
+   "shares": 6974,
+   "price_per_share_gbp": 0.5,
+   "total_value_gbp": 3487.0
   }
  ]
 }
