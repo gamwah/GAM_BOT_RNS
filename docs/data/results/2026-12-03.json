@@ -436,6 +436,20 @@
    "shares": 19000000,
    "price_per_share_gbp": null,
    "total_value_gbp": null
+  },
+  {
+   "id": "9907184",
+   "time": "03 Dec 2026 08:33 AM",
+   "company": "Macfarlane Group",
+   "ticker": "MACF",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/mfn/macfarlane-group--macf/director-pdmr-shareholding/9907184",
+   "director_name": "Ivor Gray",
+   "role": "Finance Director",
+   "direction": "buy",
+   "shares": 24482,
+   "price_per_share_gbp": 0.8125,
+   "total_value_gbp": 19891.615
   }
  ]
 }
