@@ -207,6 +207,51 @@
    "metrics_ahead": [],
    "guidance_change": "maintained",
    "watchlist": false
+  },
+  {
+   "id": "9909340",
+   "time": "04 Dec 2026 07:15 AM",
+   "company": "NV Bekaert SA",
+   "ticker": "0OQJ",
+   "headline": "Bekaert: Update on the Share Buyback Program ...",
+   "url": "https://www.investegate.co.uk/announcement/gnw/nv-bekaert-sa--0oqj/bekaert-update-on-the-share-buyback-program-/9909340",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Bekaert announces today that it has completed the last tranche of its € 200 million share buyback program.",
+   "summary": "This is a routine RNS announcement regarding the completion of a share buyback program and liquidity agreement transactions. No operational performance metrics, financial results, or guidance are disclosed. No comparison to expectations is made. This is a purely administrative update on capital allocation activities.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9909814",
+   "time": "04 Dec 2026 10:09 AM",
+   "company": "EUROPEAN BANK FOR RECONSTRUCTION & DEVELOPMENT",
+   "ticker": "62MG",
+   "headline": "3rd Quarter Results",
+   "url": "https://www.investegate.co.uk/announcement/rns/european-bank-for-reconstruction-development--62mg/3rd-quarter-results/9909814",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Publication of Financial Report at 30 September 2026",
+   "summary": "This is a regulatory announcement of the publication of the Interim Financial Report for the third quarter ending 30 September 2026. The announcement contains no commentary on performance, no comparison to expectations, no guidance statements, and no results discussion. It is purely a notification that the financial report has been submitted to the UK Listing Authority and the National Storage Mechanism. Without access to the actual financial report content, no assessment of performance versus expectations can be made.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9910140",
+   "time": "04 Dec 2026 11:59 AM",
+   "company": "NV Bekaert SA",
+   "ticker": "0OQJ",
+   "headline": "Correction: Bekaert: Update on the Share Buyb...",
+   "url": "https://www.investegate.co.uk/announcement/gnw/nv-bekaert-sa--0oqj/correction-bekaert-update-on-the-share-buyb-/9910140",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Bekaert announces today that it has completed the last tranche of its € 200 million share buyback program.",
+   "summary": "This is a routine administrative announcement regarding the completion of Bekaert's share buyback program and liquidity agreement transactions. The announcement provides transactional details on share repurchases and sales during the period 26 November to 2 December 2026, with no commentary on operating performance, financial results, or guidance versus expectations.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
