@@ -312,6 +312,36 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9910604",
+   "time": "04 Dec 2026 03:45 PM",
+   "company": "Hexagon Purus ASA",
+   "ticker": "0AC1",
+   "headline": "Hexagon Purus provides update on financial re...",
+   "url": "https://www.investegate.co.uk/announcement/gnw/hexagon-purus-asa--0ac1/hexagon-purus-provides-update-on-financial-re-/9910604",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "The operational and structural measures implemented to date have substantially reduced the Company's cost base and are supporting improved performance.",
+   "summary": "Hexagon Purus announced a financial restructuring involving a partial debt-to-equity conversion of convertible bonds. The announcement reports that operational and structural measures have reduced costs and are supporting improved performance, with sequential EBITDA improvement expected in Q4 2026. However, certain customer deliveries have been deferred to H1 2027 due to supply chain constraints, which will moderate Q4 2026 improvement. The company expects sufficient liquidity for at least 12 months based on current forecasts. Critically, this is a restructuring announcement rather than a results or guidance update. No comparison to prior expectations, analyst forecasts, or market expectations is provided. The statement about improved performance and sequential improvement is relative to prior periods, not versus external expectations.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9910605",
+   "time": "04 Dec 2026 03:45 PM",
+   "company": "HEYLO HOUSING SECURED BOND PLC",
+   "ticker": "HEY1",
+   "headline": "Portfolio Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/heylo-housing-secured-bond-plc--hey1/portfolio-update/9910605",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Publication announcement of Investor Report including Covenant Compliance as at 30th September 2026",
+   "summary": "This is a routine investor report and covenant compliance announcement for a secured bond. No performance metrics, comparisons to expectations, or guidance statements are provided. The announcement is purely informational, directing investors to the report available on the company website.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -482,6 +512,48 @@
    "shares": 467307,
    "price_per_share_gbp": null,
    "total_value_gbp": null
+  },
+  {
+   "id": "9910572",
+   "time": "04 Dec 2026 03:25 PM",
+   "company": "Palace Capital",
+   "ticker": "PCA",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/palace-capital--pca/director-pdmr-shareholding/9910572",
+   "director_name": "Valentin Pierburg",
+   "role": "Non-Executive Director",
+   "direction": "buy",
+   "shares": 666000,
+   "price_per_share_gbp": 1.57,
+   "total_value_gbp": 1045620
+  },
+  {
+   "id": "9910583",
+   "time": "04 Dec 2026 03:30 PM",
+   "company": "Neo Energy Metals",
+   "ticker": "NEO",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/neo-energy-metals--neo/director-pdmr-shareholding/9910583",
+   "director_name": "Sajjad Sabur",
+   "role": "Independent Non-Executive Director",
+   "direction": "buy",
+   "shares": 922292,
+   "price_per_share_gbp": 0.00539,
+   "total_value_gbp": 4970.61
+  },
+  {
+   "id": "9910615",
+   "time": "04 Dec 2026 04:00 PM",
+   "company": "Power Probe PLC",
+   "ticker": "PWR",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/power-probe-plc--pwr/director-pdmr-shareholding/9910615",
+   "director_name": "Ip Foo Wing",
+   "role": "Non-Executive Director",
+   "direction": "buy",
+   "shares": 10000,
+   "price_per_share_gbp": 0.59,
+   "total_value_gbp": 5900.0
   }
  ]
 }
