@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07T07:10:56+00:00",
+ "updated": "2026-12-07T12:16:08+00:00",
  "dates": [
   {
    "date": "2026-12-07",
    "counts": {
-    "STRONGLY_AHEAD": 1,
+    "STRONGLY_AHEAD": 2,
     "AHEAD": 1,
     "MIXED": 1,
     "BELOW": 1,
-    "buys": 2
+    "buys": 3
    }
   },
   {
