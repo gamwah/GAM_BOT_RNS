@@ -500,6 +500,51 @@
    ],
    "guidance_change": "maintained",
    "watchlist": false
+  },
+  {
+   "id": "9914066",
+   "time": "08 Dec 2026 08:00 AM",
+   "company": "Toyota Motor Corp.",
+   "ticker": "TYT",
+   "headline": "Tender Offer Results and Completion of Repurchase",
+   "url": "https://www.investegate.co.uk/announcement/rns/toyota-motor-corp---tyt/tender-offer-results-and-completion-of-repurchase/9914066",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Notice Concerning Results of Tender Offer for Own Shares",
+   "summary": "Toyota Motor Corporation announced the completion of a tender offer for own shares repurchase. This is a capital allocation announcement with no discussion of operational performance, financial results, or comparison to expectations.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9914209",
+   "time": "08 Dec 2026 08:40 AM",
+   "company": "Legal & General Group",
+   "ticker": "LGEN",
+   "headline": "Tender Offer - Indicative Results",
+   "url": "https://www.investegate.co.uk/announcement/rns/legal-general-group--lgen/tender-offer-indicative-results/9914209",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "The Offeror announces the indicative results of the tender offers",
+   "summary": "This is an RNS announcement regarding indicative results of tender offers for outstanding notes issued by Legal & General Finance PLC and guaranteed by Legal & General Group Plc. The announcement discloses the nominal amounts of notes tendered and the expected Final Acceptance Amount. This is a corporate action announcement (tender offer) with no comparison to expectations, guidance, or performance metrics.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9914707",
+   "time": "08 Dec 2026 12:12 PM",
+   "company": "Mobico Group",
+   "ticker": "MCG",
+   "headline": "Offer Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/mobico-group--mcg/offer-update/9914707",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Whilst the current management team has made progress simplifying and reducing risk in the Group, the financial position of the business remains challenging.",
+   "summary": "This announcement is an offer update regarding a recommended cash acquisition of Mobico by Bidco at 46 pence per share. The announcement contains no performance metrics, financial results, or comparisons to expectations. It is purely a procedural update on the acquisition process, noting voting deadlines, shareholder meeting details, proxy adviser recommendations, and management commentary supporting the offer. No operational or financial performance data is disclosed that would allow classification against expectations.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -516,6 +561,48 @@
    "shares": 126000,
    "price_per_share_gbp": 9.33,
    "total_value_gbp": 1175580.0
+  },
+  {
+   "id": "9914291",
+   "time": "08 Dec 2026 09:45 AM",
+   "company": "The Schiehallion Fund Limited NPV",
+   "ticker": "MNTN",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/the-schiehallion-fund-limited-npv--mntn/director-pdmr-shareholding/9914291",
+   "director_name": "Richard Holmes",
+   "role": "Director of The Schiehallion Fund Limited",
+   "direction": "buy",
+   "shares": 31155,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
+  },
+  {
+   "id": "9914313",
+   "time": "08 Dec 2026 10:00 AM",
+   "company": "M&G",
+   "ticker": "MNG",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/m-g--mng/director-pdmr-shareholding/9914313",
+   "director_name": "Matthew Howells",
+   "role": "Chief People Officer",
+   "direction": "other",
+   "shares": 6828,
+   "price_per_share_gbp": 1.63,
+   "total_value_gbp": 11129.64
+  },
+  {
+   "id": "9914685",
+   "time": "08 Dec 2026 12:00 PM",
+   "company": "LSL Property Services",
+   "ticker": "LSL",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/lsl-property-services--lsl/director-pdmr-shareholding-/9914685",
+   "director_name": "Adam Castleton",
+   "role": "Chief Executive Officer",
+   "direction": "other",
+   "shares": 9321,
+   "price_per_share_gbp": 1.99,
+   "total_value_gbp": 18548.79
   }
  ]
 }
