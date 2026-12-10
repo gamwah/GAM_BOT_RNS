@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T02:54:57+00:00",
+ "generated": "2026-12-10T07:07:43+00:00",
  "benchmark": "^FTAS",
  "horizons": [
   "1d",
@@ -9,6 +9,115 @@
  ],
  "events": [
   {
+   "id": "9917379",
+   "date": "2026-12-09",
+   "ticker": "FXPO",
+   "company": "Ferrexpo",
+   "classification": "AHEAD",
+   "key_quote": "the tax authority has issued a new audit report, dated 1 December 2026 (the \"New Report\"), assessing a significantly reduced penalty against FPM in the total amount of approximately UAH 676.5 million (approximately US$15.0 million). This supersedes the penalty assessed in the Initial Report.",
+   "url": "https://www.investegate.co.uk/announcement/rns/ferrexpo--fxpo/update-regarding-ukrainian-subsidiary/9917379",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9915468",
+   "date": "2026-12-09",
+   "ticker": "PROC",
+   "company": "ProCook Group",
+   "classification": "AHEAD",
+   "key_quote": "Outperformed the ~£5bn UK kitchenware market by +20%pts, as we continue to grow our share",
+   "url": "https://www.investegate.co.uk/announcement/rns/procook-group--proc/interim-results/9915468",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9915463",
+   "date": "2026-12-09",
+   "ticker": "IHP",
+   "company": "IntegraFin Holding",
+   "classification": "STRONGLY_AHEAD",
+   "key_quote": "We have delivered a step change in profitability with 24% underlying EPS growth, driven by our compelling revenue fundamentals, the successful implementation of the cost management programme and the inherent operational scalability of our platform.",
+   "url": "https://www.investegate.co.uk/announcement/rns/integrafin-holding--ihp/final-results/9915463",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9915447",
+   "date": "2026-12-09",
+   "ticker": "CHRT",
+   "company": "Cohort",
+   "classification": "MIXED",
+   "key_quote": "Underlying performance across the Group in the first half was in line with or ahead of our expectations, apart from a disappointing cost increase arising from underperforming projects at SEA, which has impacted overall group adjusted and statutory profitability.",
+   "url": "https://www.investegate.co.uk/announcement/rns/cohort--chrt/half-year-results/9915447",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9915445",
+   "date": "2026-12-09",
+   "ticker": "STEM",
+   "company": "SThree",
+   "classification": "AHEAD",
+   "key_quote": "FY26 PBT is now expected to be approximately £14 million, ahead of the previously announced guidance of at least £12 million PBT",
+   "url": "https://www.investegate.co.uk/announcement/rns/sthree--stem/trading-update/9915445",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9915437",
+   "date": "2026-12-09",
+   "ticker": "JCGI",
+   "company": "JpMorgan China Growth & Income",
+   "classification": "AHEAD",
+   "key_quote": "it was encouraging, however, that the total return in NAV outperformed the Benchmark by 5.1% reflecting the positive contribution of improved stock picking",
+   "url": "https://www.investegate.co.uk/announcement/rns/jpmorgan-china-growth-income--jcgi/final-results/9915437",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9915428",
+   "date": "2026-12-09",
+   "ticker": "SVNS",
+   "company": "Solvonis Therapeutics PLC",
+   "classification": "BELOW",
+   "key_quote": "The decision to stop the trial was informed by an interim analysis indicating that variability in the data would require an increase in recruitment numbers. This was deemed unfeasible, alongside the NIHR and MRC funding to the trial coming to an end.",
+   "url": "https://www.investegate.co.uk/announcement/rns/solvonis-therapeutics-plc--svns/research-development-update/9915428",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9915417",
+   "date": "2026-12-09",
+   "ticker": "HSP",
+   "company": "Hargreaves Services",
+   "classification": "AHEAD",
+   "key_quote": "The Services business will deliver full year underlying profit before tax ahead of the current market expectations.",
+   "url": "https://www.investegate.co.uk/announcement/rns/hargreaves-services--hsp/trading-update-and-notice-of-interim-results-/9915417",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9915372",
+   "date": "2026-12-09",
+   "ticker": "0ACY",
+   "company": "TUI AG N Ord Shs",
+   "classification": "AHEAD",
+   "key_quote": "Group underlying EBIT of €1,280m at constant currency towards the upper end of the adjusted €1.2bn to €1.3bn guidance range",
+   "url": "https://www.investegate.co.uk/announcement/eqs/tui-ag-n-ord-shs--0acy/eqs-news-tui-group-full-year-results-to-30-/9915372",
+   "returns": {
+    "1d": 0.0975,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0943,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
    "id": "9913285",
    "date": "2026-12-08",
    "ticker": "CHG",
@@ -16,8 +125,18 @@
    "classification": "AHEAD",
    "key_quote": "Chemring delivered a solid performance in 2026. Strong results in Countermeasures & Energetics helped lift underlying operating profit from continuing operations by 13%, despite delayed defence contract awards and lower utilisation at Roke.",
    "url": "https://www.investegate.co.uk/announcement/rns/chemring-group--chg/results-for-the-year-ended-31-october-2026/9913285",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": -0.0251,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0226,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913284",
@@ -27,8 +146,18 @@
    "classification": "AHEAD",
    "key_quote": "record revenue and double-digit growth while continuing to gain market share despite a challenging consumer environment",
    "url": "https://www.investegate.co.uk/announcement/rns/victorian-plumbing-group--vic/final-results/9913284",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0071,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0096,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913269",
@@ -38,8 +167,18 @@
    "classification": "AHEAD",
    "key_quote": "EPS: 14.3p, up 22% (on a constant currency basis), ahead of consensus despite external headwinds",
    "url": "https://www.investegate.co.uk/announcement/rns/ssp-group--sspg/2026-full-year-results-announcement/9913269",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": -0.1331,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.1306,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913244",
@@ -49,8 +188,18 @@
    "classification": "MIXED",
    "key_quote": "slightly ahead of amended expectations announced 6 October",
    "url": "https://www.investegate.co.uk/announcement/rns/celebrus-technologies--clbs/half-year-results-and-board-changes/9913244",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": -0.0804,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0778,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913237",
@@ -71,8 +220,18 @@
    "classification": "AHEAD",
    "key_quote": "The Broking division has continued to deliver ahead of previous expectations, with freight rates and asset values remaining very high across many of the Group's key shipping markets driving significant client activity",
    "url": "https://www.investegate.co.uk/announcement/rns/clarkson--ckn/trading-statement/9913236",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.028,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0306,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913234",
@@ -82,8 +241,18 @@
    "classification": "STRONGLY_AHEAD",
    "key_quote": "The strong economics demonstrate a robust project with low costs supporting EBITDA margins of c. 68%, firmly positioning us as a low-cost producer of rare earths.",
    "url": "https://www.investegate.co.uk/announcement/rns/rainbow-rare-earths-limited-npv--rbw/phalaborwa-project-pre-feasibility-study-results/9913234",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": -0.0444,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0419,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913230",
@@ -93,8 +262,18 @@
    "classification": "AHEAD",
    "key_quote": "Above consensus profit delivered; underlying operating profit from continuing operations increasing by 27% to £1.9m, a fourth consecutive year of improvement in profitability.",
    "url": "https://www.investegate.co.uk/announcement/rns/diales-group-plc--dial/preliminary-results-year-ended-30-september-2026/9913230",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0333,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0359,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913227",
@@ -115,8 +294,18 @@
    "classification": "AHEAD",
    "key_quote": "The Company delivered an encouraging return to outperformance, driven by a combination of stock and sector selection. Over the six-month period to 31 October 2026, the Company's net asset value ('NAV') per share total return was positive 12.3% compared to positive 5.5% for the FTSE All-Share Index total return.",
    "url": "https://www.investegate.co.uk/announcement/rns/baillie-gifford-uk-growth-trust--bguk/baillie-gifford-uk-growth-trust-interim-results/9913222",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": -0.0175,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0149,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913210",
@@ -126,8 +315,18 @@
    "classification": "AHEAD",
    "key_quote": "Revenue increased 28% to £8.3 million (2025: £6.5 million), ahead of market guidance, reflecting increased activity on existing programmes, contract extensions and new biomarker-related work.",
    "url": "https://www.investegate.co.uk/announcement/rns/ixico--ixi/financial-results-for-year-ended-30-september-2026/9913210",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0323,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0348,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913207",
@@ -137,8 +336,18 @@
    "classification": "AHEAD",
    "key_quote": "core revenue of not less than £345 million (2025/26: £316.1 million) and profit before tax estimated to be not less than £150 million (2025/26: £140.8 million)",
    "url": "https://www.investegate.co.uk/announcement/rns/games-workshop-group--gaw/trading-update/9913207",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": -0.1057,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.1032,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913194",
@@ -148,8 +357,18 @@
    "classification": "STRONGLY_AHEAD",
    "key_quote": "We now expect revenue for Full Year to 31st December 2026 to reach at least $16 million, compared to our previous guidance of at least $14.8 million",
    "url": "https://www.investegate.co.uk/announcement/rns/itaconix--itx/trading-update-/9913194",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0135,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0161,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9913183",
@@ -159,8 +378,18 @@
    "classification": "AHEAD",
    "key_quote": "Confident of delivering full year results in line with recently upgraded market expectations",
    "url": "https://www.investegate.co.uk/announcement/rns/btg-consulting-plc--btg/half-year-results/9913183",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": -0.0083,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0058,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9912225",
@@ -540,13 +769,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/cloudcoco-group--clco/year-end-trading-update-/9904784",
    "returns": {
     "1d": 0.3824,
-    "5d": null,
+    "5d": 0.2941,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.3707,
-    "5d": null,
+    "5d": 0.28,
     "1m": null,
     "3m": null
    }
@@ -561,13 +790,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/andrada-mining-limited-npv--atm/brandberg-west-drill-programme-results/9904086",
    "returns": {
     "1d": -0.0333,
-    "5d": null,
+    "5d": -0.0938,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.045,
-    "5d": null,
+    "5d": -0.1079,
     "1m": null,
     "3m": null
    }
@@ -582,13 +811,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/windar-photonics--wpho/trading-and-product-update/9903840",
    "returns": {
     "1d": -0.1311,
-    "5d": null,
+    "5d": -0.1475,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.1428,
-    "5d": null,
+    "5d": -0.1617,
     "1m": null,
     "3m": null
    }
@@ -603,13 +832,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/ariana-resources--aau/dokwe-project-feasibility-programme-update/9903835",
    "returns": {
     "1d": 0.037,
-    "5d": null,
+    "5d": 0.037,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.0254,
-    "5d": null,
+    "5d": 0.0229,
     "1m": null,
     "3m": null
    }
@@ -624,13 +853,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/schroder-asia-pacific-fund--sdp/final-results/9903776",
    "returns": {
     "1d": -0.0093,
-    "5d": null,
+    "5d": -0.0293,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.021,
-    "5d": null,
+    "5d": -0.0435,
     "1m": null,
     "3m": null
    }
@@ -645,13 +874,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/zigup--zig/interim-results/9903765",
    "returns": {
     "1d": 0.0336,
-    "5d": null,
+    "5d": 0.0794,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.0219,
-    "5d": null,
+    "5d": 0.0653,
     "1m": null,
     "3m": null
    }
@@ -666,13 +895,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/johnson-service-group--jsg/trading-update-and-fy27-outlook/9903759",
    "returns": {
     "1d": -0.1455,
-    "5d": null,
+    "5d": -0.1989,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.1572,
-    "5d": null,
+    "5d": -0.2131,
     "1m": null,
     "3m": null
    }
@@ -687,13 +916,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/solid-state--soli/interim-results-analyst-briefing-investor-pres/9903758",
    "returns": {
     "1d": -0.0386,
-    "5d": null,
+    "5d": -0.0241,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0502,
-    "5d": null,
+    "5d": -0.0382,
     "1m": null,
     "3m": null
    }
@@ -708,13 +937,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/discoverie-group--dscv/fy27-half-year-results/9903750",
    "returns": {
     "1d": -0.0419,
-    "5d": null,
+    "5d": -0.0559,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0536,
-    "5d": null,
+    "5d": -0.07,
     "1m": null,
     "3m": null
    }
@@ -13321,13 +13550,13 @@
     "1d": 0.0839,
     "5d": 0.1419,
     "1m": 0.0581,
-    "3m": null
+    "3m": 0.1097
    },
    "excess": {
     "1d": 0.08,
     "5d": 0.1226,
     "1m": 0.0611,
-    "3m": null
+    "3m": 0.0793
    }
   },
   {
@@ -13342,13 +13571,13 @@
     "1d": -0.0256,
     "5d": -0.1282,
     "1m": -0.1282,
-    "3m": null
+    "3m": -0.1282
    },
    "excess": {
     "1d": -0.0295,
     "5d": -0.1476,
     "1m": -0.1251,
-    "3m": null
+    "3m": -0.1586
    }
   },
   {
@@ -15396,18 +15625,18 @@
  "summary": {
   "STRONGLY_AHEAD": {
    "1d": {
-    "n": 180,
-    "avg_return": 0.0322,
-    "avg_excess": 0.0321,
-    "median_excess": 0.0206,
-    "hit_rate": 0.711
+    "n": 182,
+    "avg_return": 0.0317,
+    "avg_excess": 0.0316,
+    "median_excess": 0.0202,
+    "hit_rate": 0.709
    },
    "5d": {
-    "n": 172,
-    "avg_return": 0.0297,
-    "avg_excess": 0.029,
+    "n": 174,
+    "avg_return": 0.0295,
+    "avg_excess": 0.0287,
     "median_excess": 0.024,
-    "hit_rate": 0.622
+    "hit_rate": 0.621
    },
    "1m": {
     "n": 137,
@@ -15426,18 +15655,18 @@
   },
   "AHEAD": {
    "1d": {
-    "n": 325,
-    "avg_return": 0.0087,
-    "avg_excess": 0.0084,
+    "n": 335,
+    "avg_return": 0.0081,
+    "avg_excess": 0.008,
     "median_excess": 0.0045,
-    "hit_rate": 0.569
+    "hit_rate": 0.567
    },
    "5d": {
-    "n": 316,
-    "avg_return": 0.0056,
-    "avg_excess": 0.0069,
-    "median_excess": 0.0049,
-    "hit_rate": 0.525
+    "n": 321,
+    "avg_return": 0.0061,
+    "avg_excess": 0.0072,
+    "median_excess": 0.0046,
+    "hit_rate": 0.523
    },
    "1m": {
     "n": 244,
@@ -15447,20 +15676,20 @@
     "hit_rate": 0.467
    },
    "3m": {
-    "n": 36,
-    "avg_return": -0.0747,
-    "avg_excess": -0.0734,
+    "n": 38,
+    "avg_return": -0.0712,
+    "avg_excess": -0.0717,
     "median_excess": -0.067,
-    "hit_rate": 0.25
+    "hit_rate": 0.263
    }
   },
   "MIXED": {
    "1d": {
-    "n": 73,
-    "avg_return": -0.06,
-    "avg_excess": -0.0603,
-    "median_excess": -0.0335,
-    "hit_rate": 0.288
+    "n": 74,
+    "avg_return": -0.0603,
+    "avg_excess": -0.0605,
+    "median_excess": -0.0356,
+    "hit_rate": 0.284
    },
    "5d": {
     "n": 72,
@@ -15493,11 +15722,11 @@
     "hit_rate": 0.175
    },
    "5d": {
-    "n": 112,
-    "avg_return": -0.1581,
-    "avg_excess": -0.1587,
-    "median_excess": -0.0975,
-    "hit_rate": 0.196
+    "n": 114,
+    "avg_return": -0.1583,
+    "avg_excess": -0.1592,
+    "median_excess": -0.0989,
+    "hit_rate": 0.193
    },
    "1m": {
     "n": 80,
@@ -15548,30 +15777,26 @@
   "ADS",
   "AIRA",
   "ALH",
-  "BGUK",
-  "BTG",
-  "CHG",
-  "CKN",
-  "CLBS",
+  "CHRT",
   "COOK",
-  "DIAL",
   "EQIP",
   "FNEWS",
-  "GAW",
+  "FXPO",
   "HEY1",
   "HLPD",
-  "ITX",
-  "IXI",
+  "HSP",
+  "IHP",
+  "JCGI",
   "MARU",
   "MCJ",
   "PBX",
-  "RBW",
+  "PROC",
   "SHPP",
   "SNOX",
-  "SSPG",
+  "STEM",
+  "SVNS",
   "TTA",
   "UNTU",
-  "VIC",
   "ZCC"
  ],
  "suspect": [
