@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T07:07:43+00:00",
+ "generated": "2026-12-11T08:41:07+00:00",
  "benchmark": "^FTAS",
  "horizons": [
   "1d",
@@ -9,6 +9,280 @@
  ],
  "events": [
   {
+   "id": "9920483",
+   "date": "2026-12-11",
+   "ticker": "WRKS",
+   "company": "TheWorks.Co.Uk",
+   "classification": "AHEAD",
+   "key_quote": "The Company continues to trade in line with recently upgraded market expectations for the current financial year",
+   "url": "https://www.investegate.co.uk/announcement/rns/theworks-co-uk--wrks/board-update/9920483",
+   "returns": {
+    "1d": -0.1077,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0917,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9920482",
+   "date": "2026-12-11",
+   "ticker": "MCJ",
+   "company": "Majestic Corporation Plc",
+   "classification": "BELOW",
+   "key_quote": "world prices of most metals have seen declines...this will have a negative impact on both revenues and profits compared with the market conditions and thus the Company's expectations that existed at the publication of the interim results",
+   "url": "https://www.investegate.co.uk/announcement/rns/majestic-corporation-plc--mcj/trading-update-appointment-of-director-/9920482",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9920405",
+   "date": "2026-12-11",
+   "ticker": "EGL",
+   "company": "Ecofin Global Utilities and Infrastructure Trust",
+   "classification": "MIXED",
+   "key_quote": "the Company achieved a net asset value (\"NAV\") per share total return of 4.3% and a share price total return of 19.2%, outperforming comparator indices and, in particular, the MSCI World Utilities Index over one and three-year periods on a share price total return basis",
+   "url": "https://www.investegate.co.uk/announcement/rns/ecofin-global-utilities-and-infrastructure-trust--egl/annual-results-year-ended-30-september-2026/9920405",
+   "returns": {
+    "1d": -0.0037,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0123,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9920389",
+   "date": "2026-12-11",
+   "ticker": "JFJ",
+   "company": "JPMorgan Japanese Inv Trust",
+   "classification": "MIXED",
+   "key_quote": "the Company delivered a net asset value (NAV) total return of +19.2% (in sterling terms with debt at fair value) over the financial year which was 7.9 percentage points below the TOPIX Index...Over the past ten years, the Company's average annualised NAV total return was +10.0%, ahead of the benchmark return of +9.1%.",
+   "url": "https://www.investegate.co.uk/announcement/rns/jpmorgan-japanese-inv-trust--jfj/final-results/9920389",
+   "returns": {
+    "1d": -0.029,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.013,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9920373",
+   "date": "2026-12-11",
+   "ticker": "ULTP",
+   "company": "Ultimate Products",
+   "classification": "MIXED",
+   "key_quote": "UK branded sales returned to moderate growth in the first quarter",
+   "url": "https://www.investegate.co.uk/announcement/rns/ultimate-products--ultp/agm-statement/9920373",
+   "returns": {
+    "1d": -0.037,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.021,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9919016",
+   "date": "2026-12-10",
+   "ticker": "93LF",
+   "company": "HOME GROUP LD",
+   "classification": "AHEAD",
+   "key_quote": "performance is ahead of budget, and we remain on track to deliver a full year outcome which is in line with our budget and improves on the prior year",
+   "url": "https://www.investegate.co.uk/announcement/rns/home-group-ld--93lf/trading-statement/9919016",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9917824",
+   "date": "2026-12-10",
+   "ticker": "EAAS",
+   "company": "eEnergy Group",
+   "classification": "BELOW",
+   "key_quote": "below prior market expectations",
+   "url": "https://www.investegate.co.uk/announcement/rns/eenergy-group--eaas/trading-update-/9917824",
+   "returns": {
+    "1d": -0.5358,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.5267,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9917801",
+   "date": "2026-12-10",
+   "ticker": "SRP",
+   "company": "Serco Group",
+   "classification": "STRONGLY_AHEAD",
+   "key_quote": "Underlying operating profit: at least £305m, up 13% at constant currency, ahead of prior guidance of around £300m.",
+   "url": "https://www.investegate.co.uk/announcement/rns/serco-group--srp/serco-pre-close-trading-update/9917801",
+   "returns": {
+    "1d": -0.0363,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0271,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9917800",
+   "date": "2026-12-10",
+   "ticker": "NCC",
+   "company": "NCC Group",
+   "classification": "AHEAD",
+   "key_quote": "delivering revenue in line with market expectations and Adjusted EBITDA ahead of expectations",
+   "url": "https://www.investegate.co.uk/announcement/rns/ncc-group--ncc/audited-results-for-the-year-ended-30-09-2026-/9917800",
+   "returns": {
+    "1d": -0.2503,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.2411,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9917786",
+   "date": "2026-12-10",
+   "ticker": "SMIF",
+   "company": "TwentyFour Select Monthly Income Fund Limited",
+   "classification": "AHEAD",
+   "key_quote": "SMIF has continued to deliver ahead of its target dividend, whilst allocating to higher average credit quality in the face of an uncertain macro environment.",
+   "url": "https://www.investegate.co.uk/announcement/prn/twentyfour-select-monthly-income-fund-limited--smif/final-results-for-the-year-ended-30-september-/9917786",
+   "returns": {
+    "1d": 0.0012,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0103,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9917776",
+   "date": "2026-12-10",
+   "ticker": "WOSG",
+   "company": "Watches of Switzerland Group",
+   "classification": "AHEAD",
+   "key_quote": "Adjusted EBIT increased by 32% to £91 million, ahead of the range we indicated at our November trading update, with margin expanding by 120bps and statutory profit before tax growing +42% to £86 million.",
+   "url": "https://www.investegate.co.uk/announcement/rns/watches-of-switzerland-group--wosg/h1-fy27-results/9917776",
+   "returns": {
+    "1d": -0.0076,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0015,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9917770",
+   "date": "2026-12-10",
+   "ticker": "PSDL",
+   "company": "Phoenix Spree Deutschland Limited Shs NPV",
+   "classification": "AHEAD",
+   "key_quote": "2026 sales ahead of 2025: €43.0m notarised to 8 December, c.20% above the €36.0m for the whole of 2025. FY 2026 outlook: notarisations of €45m–€47m expected, materially above 2025.",
+   "url": "https://www.investegate.co.uk/announcement/rns/phoenix-spree-deutschland-limited-shs-npv--psdl/condominium-sales-update/9917770",
+   "returns": {
+    "1d": -0.0202,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.011,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9917762",
+   "date": "2026-12-10",
+   "ticker": "MNKS",
+   "company": "Monks Inv Trust",
+   "classification": "BELOW",
+   "key_quote": "Performance was disappointing relative to the comparative index. The principal detractors included holdings in the industrials and technology sectors, with individual stock performance and the Company's positioning relative to the index contributing to the shortfall.",
+   "url": "https://www.investegate.co.uk/announcement/rns/monks-inv-trust--mnks/monks-investment-trust-plc-half-year-results/9917762",
+   "returns": {
+    "1d": -0.0039,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0052,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9917753",
+   "date": "2026-12-10",
+   "ticker": "HDD",
+   "company": "Hardide",
+   "classification": "STRONGLY_AHEAD",
+   "key_quote": "2026 was a transformational year for Hardide, in which we more than doubled revenues and delivered record results.",
+   "url": "https://www.investegate.co.uk/announcement/rns/hardide--hdd/annual-results-to-30-september-2026/9917753",
+   "returns": {
+    "1d": 0.0646,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0738,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
    "id": "9917379",
    "date": "2026-12-09",
    "ticker": "FXPO",
@@ -16,8 +290,18 @@
    "classification": "AHEAD",
    "key_quote": "the tax authority has issued a new audit report, dated 1 December 2026 (the \"New Report\"), assessing a significantly reduced penalty against FPM in the total amount of approximately UAH 676.5 million (approximately US$15.0 million). This supersedes the penalty assessed in the Initial Report.",
    "url": "https://www.investegate.co.uk/announcement/rns/ferrexpo--fxpo/update-regarding-ukrainian-subsidiary/9917379",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0839,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0807,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9915468",
@@ -27,8 +311,18 @@
    "classification": "AHEAD",
    "key_quote": "Outperformed the ~£5bn UK kitchenware market by +20%pts, as we continue to grow our share",
    "url": "https://www.investegate.co.uk/announcement/rns/procook-group--proc/interim-results/9915468",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": -0.2679,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.2711,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9915463",
@@ -38,8 +332,18 @@
    "classification": "STRONGLY_AHEAD",
    "key_quote": "We have delivered a step change in profitability with 24% underlying EPS growth, driven by our compelling revenue fundamentals, the successful implementation of the cost management programme and the inherent operational scalability of our platform.",
    "url": "https://www.investegate.co.uk/announcement/rns/integrafin-holding--ihp/final-results/9915463",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0888,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0856,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9915447",
@@ -49,8 +353,18 @@
    "classification": "MIXED",
    "key_quote": "Underlying performance across the Group in the first half was in line with or ahead of our expectations, apart from a disappointing cost increase arising from underperforming projects at SEA, which has impacted overall group adjusted and statutory profitability.",
    "url": "https://www.investegate.co.uk/announcement/rns/cohort--chrt/half-year-results/9915447",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": -0.1835,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.1867,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9915445",
@@ -60,8 +374,18 @@
    "classification": "AHEAD",
    "key_quote": "FY26 PBT is now expected to be approximately £14 million, ahead of the previously announced guidance of at least £12 million PBT",
    "url": "https://www.investegate.co.uk/announcement/rns/sthree--stem/trading-update/9915445",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0231,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0199,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9915437",
@@ -71,8 +395,18 @@
    "classification": "AHEAD",
    "key_quote": "it was encouraging, however, that the total return in NAV outperformed the Benchmark by 5.1% reflecting the positive contribution of improved stock picking",
    "url": "https://www.investegate.co.uk/announcement/rns/jpmorgan-china-growth-income--jcgi/final-results/9915437",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0022,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.001,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9915428",
@@ -82,8 +416,18 @@
    "classification": "BELOW",
    "key_quote": "The decision to stop the trial was informed by an interim analysis indicating that variability in the data would require an increase in recruitment numbers. This was deemed unfeasible, alongside the NIHR and MRC funding to the trial coming to an end.",
    "url": "https://www.investegate.co.uk/announcement/rns/solvonis-therapeutics-plc--svns/research-development-update/9915428",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": -0.4706,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.4738,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9915417",
@@ -93,8 +437,18 @@
    "classification": "AHEAD",
    "key_quote": "The Services business will deliver full year underlying profit before tax ahead of the current market expectations.",
    "url": "https://www.investegate.co.uk/announcement/rns/hargreaves-services--hsp/trading-update-and-notice-of-interim-results-/9915417",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0032,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9915372",
@@ -401,13 +755,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/glencore--glen/december-2026-investor-update/9912225",
    "returns": {
     "1d": -0.0182,
-    "5d": null,
+    "5d": -0.0334,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.018,
-    "5d": null,
+    "5d": -0.0089,
     "1m": null,
     "3m": null
    }
@@ -422,13 +776,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/medpal-ai-plc--mpal/november-trading-update-/9910912",
    "returns": {
     "1d": -0.1672,
-    "5d": null,
+    "5d": -0.2459,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.167,
-    "5d": null,
+    "5d": -0.2214,
     "1m": null,
     "3m": null
    }
@@ -443,13 +797,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/autins-group--autg/trading-update-and-revised-outlook/9910909",
    "returns": {
     "1d": -0.2568,
-    "5d": null,
+    "5d": -0.3243,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.2566,
-    "5d": null,
+    "5d": -0.2998,
     "1m": null,
     "3m": null
    }
@@ -485,13 +839,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/topps-tiles--tpt/annual-financial-results/9910886",
    "returns": {
     "1d": 0.0092,
-    "5d": null,
+    "5d": -0.0183,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.0094,
-    "5d": null,
+    "5d": 0.0061,
     "1m": null,
     "3m": null
    }
@@ -506,13 +860,13 @@
    "url": "https://www.investegate.co.uk/announcement/mfn/metals-exploration--mtl/runruno-operational-update/9908590",
    "returns": {
     "1d": 0.0074,
-    "5d": null,
+    "5d": 0.0474,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.003,
-    "5d": null,
+    "5d": 0.0517,
     "1m": null,
     "3m": null
    }
@@ -538,13 +892,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/unicorn-aim-vct--uav/final-results/9908527",
    "returns": {
     "1d": 0.0,
-    "5d": null,
+    "5d": 0.0,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0044,
-    "5d": null,
+    "5d": 0.0042,
     "1m": null,
     "3m": null
    }
@@ -559,13 +913,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/canadian-general-investments-ltd---cgi/portfolio-update/9908475",
    "returns": {
     "1d": -0.0077,
-    "5d": null,
+    "5d": -0.0115,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0121,
-    "5d": null,
+    "5d": -0.0072,
     "1m": null,
     "3m": null
    }
@@ -580,13 +934,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/ascent-resources--ast/final-results/9906236",
    "returns": {
     "1d": 0.0,
-    "5d": null,
+    "5d": 0.0,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0007,
-    "5d": null,
+    "5d": -0.0057,
     "1m": null,
     "3m": null
    }
@@ -601,13 +955,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/duke-royalty-limited--duke/interim-financial-results-/9906235",
    "returns": {
     "1d": -0.2738,
-    "5d": null,
+    "5d": -0.219,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.2746,
-    "5d": null,
+    "5d": -0.2247,
     "1m": null,
     "3m": null
    }
@@ -622,13 +976,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/fevara-plc--fva/unaudited-preliminary-annual-results-/9906229",
    "returns": {
     "1d": -0.0107,
-    "5d": null,
+    "5d": -0.0391,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0114,
-    "5d": null,
+    "5d": -0.0448,
     "1m": null,
     "3m": null
    }
@@ -643,13 +997,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/future--futr/2026-full-year-results-/9906196",
    "returns": {
     "1d": -0.0944,
-    "5d": null,
+    "5d": 0.025,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0952,
-    "5d": null,
+    "5d": 0.0194,
     "1m": null,
     "3m": null
    }
@@ -664,13 +1018,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/premier-miton-group--pmi/full-year-results-for-the-year-ended-30-sep-2026/9906193",
    "returns": {
     "1d": 0.0261,
-    "5d": null,
+    "5d": 0.0348,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.0253,
-    "5d": null,
+    "5d": 0.0291,
     "1m": null,
     "3m": null
    }
@@ -685,13 +1039,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/schroder-uk-mid-cap-fund--scp/final-results/9906177",
    "returns": {
     "1d": 0.016,
-    "5d": null,
+    "5d": 0.04,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.0153,
-    "5d": null,
+    "5d": 0.0343,
     "1m": null,
     "3m": null
    }
@@ -706,13 +1060,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/aj-bell--ajb/final-results/9906171",
    "returns": {
     "1d": 0.0147,
-    "5d": null,
+    "5d": 0.072,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.014,
-    "5d": null,
+    "5d": 0.0663,
     "1m": null,
     "3m": null
    }
@@ -727,13 +1081,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/tt-electronics--ttg/trading-update/9906167",
    "returns": {
     "1d": 0.2459,
-    "5d": null,
+    "5d": 0.2951,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.2452,
-    "5d": null,
+    "5d": 0.2894,
     "1m": null,
     "3m": null
    }
@@ -748,13 +1102,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/moneysupermarket-com-group--mony/trading-statement/9906142",
    "returns": {
     "1d": 0.1072,
-    "5d": null,
+    "5d": 0.1696,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.1065,
-    "5d": null,
+    "5d": 0.1639,
     "1m": null,
     "3m": null
    }
@@ -3461,13 +3815,13 @@
    "returns": {
     "1d": -0.0093,
     "5d": -0.0593,
-    "1m": null,
+    "1m": -0.0663,
     "3m": null
    },
    "excess": {
     "1d": -0.012,
     "5d": -0.0226,
-    "1m": null,
+    "1m": -0.0486,
     "3m": null
    }
   },
@@ -3514,13 +3868,13 @@
    "returns": {
     "1d": 0.0,
     "5d": -0.1779,
-    "1m": null,
+    "1m": -0.3282,
     "3m": null
    },
    "excess": {
     "1d": -0.0027,
     "5d": -0.1411,
-    "1m": null,
+    "1m": -0.3105,
     "3m": null
    }
   },
@@ -3535,13 +3889,13 @@
    "returns": {
     "1d": 0.0107,
     "5d": 0.0,
-    "1m": null,
+    "1m": -0.0036,
     "3m": null
    },
    "excess": {
     "1d": 0.0081,
     "5d": 0.0367,
-    "1m": null,
+    "1m": 0.0141,
     "3m": null
    }
   },
@@ -3556,13 +3910,13 @@
    "returns": {
     "1d": 0.0768,
     "5d": -0.0171,
-    "1m": null,
+    "1m": 0.0727,
     "3m": null
    },
    "excess": {
     "1d": 0.0742,
     "5d": 0.0196,
-    "1m": null,
+    "1m": 0.0904,
     "3m": null
    }
   },
@@ -3631,13 +3985,13 @@
    "returns": {
     "1d": -0.0241,
     "5d": -0.1633,
-    "1m": null,
+    "1m": -0.1169,
     "3m": null
    },
    "excess": {
     "1d": -0.0263,
     "5d": -0.1376,
-    "1m": null,
+    "1m": -0.1173,
     "3m": null
    }
   },
@@ -3663,13 +4017,13 @@
    "returns": {
     "1d": -0.044,
     "5d": -0.0772,
-    "1m": null,
+    "1m": 0.0526,
     "3m": null
    },
    "excess": {
     "1d": -0.0462,
     "5d": -0.0515,
-    "1m": null,
+    "1m": 0.0521,
     "3m": null
    }
   },
@@ -3684,13 +4038,13 @@
    "returns": {
     "1d": 0.0857,
     "5d": 0.1143,
-    "1m": null,
+    "1m": 0.2929,
     "3m": null
    },
    "excess": {
     "1d": 0.0835,
     "5d": 0.14,
-    "1m": null,
+    "1m": 0.2924,
     "3m": null
    }
   },
@@ -3705,13 +4059,13 @@
    "returns": {
     "1d": -0.1467,
     "5d": -0.1151,
-    "1m": null,
+    "1m": -0.2563,
     "3m": null
    },
    "excess": {
     "1d": -0.1489,
     "5d": -0.0894,
-    "1m": null,
+    "1m": -0.2568,
     "3m": null
    }
   },
@@ -3726,13 +4080,13 @@
    "returns": {
     "1d": -0.0365,
     "5d": -0.0502,
-    "1m": null,
+    "1m": -0.0394,
     "3m": null
    },
    "excess": {
     "1d": -0.0387,
     "5d": -0.0245,
-    "1m": null,
+    "1m": -0.0398,
     "3m": null
    }
   },
@@ -3747,13 +4101,13 @@
    "returns": {
     "1d": -0.0139,
     "5d": -0.0166,
-    "1m": null,
+    "1m": -0.0174,
     "3m": null
    },
    "excess": {
     "1d": -0.0162,
     "5d": 0.0092,
-    "1m": null,
+    "1m": -0.0179,
     "3m": null
    }
   },
@@ -3768,13 +4122,13 @@
    "returns": {
     "1d": 0.0385,
     "5d": -0.0615,
-    "1m": null,
+    "1m": -0.0769,
     "3m": null
    },
    "excess": {
     "1d": 0.0362,
     "5d": -0.0358,
-    "1m": null,
+    "1m": -0.0774,
     "3m": null
    }
   },
@@ -3789,13 +4143,13 @@
    "returns": {
     "1d": -0.0304,
     "5d": -0.0114,
-    "1m": null,
+    "1m": 0.1939,
     "3m": null
    },
    "excess": {
     "1d": -0.0326,
     "5d": 0.0144,
-    "1m": null,
+    "1m": 0.1935,
     "3m": null
    }
   },
@@ -3810,13 +4164,13 @@
    "returns": {
     "1d": 0.0256,
     "5d": -0.0314,
-    "1m": null,
+    "1m": 0.0994,
     "3m": null
    },
    "excess": {
     "1d": 0.0233,
     "5d": -0.0056,
-    "1m": null,
+    "1m": 0.099,
     "3m": null
    }
   },
@@ -3831,13 +4185,13 @@
    "returns": {
     "1d": -0.1264,
     "5d": -0.1356,
-    "1m": null,
+    "1m": -0.1149,
     "3m": null
    },
    "excess": {
     "1d": -0.1287,
     "5d": -0.1099,
-    "1m": null,
+    "1m": -0.1154,
     "3m": null
    }
   },
@@ -3852,13 +4206,13 @@
    "returns": {
     "1d": 0.0769,
     "5d": 0.0136,
-    "1m": null,
+    "1m": 0.1765,
     "3m": null
    },
    "excess": {
     "1d": 0.0747,
     "5d": 0.0393,
-    "1m": null,
+    "1m": 0.176,
     "3m": null
    }
   },
@@ -3873,13 +4227,13 @@
    "returns": {
     "1d": -0.1154,
     "5d": -0.1538,
-    "1m": null,
+    "1m": -0.3269,
     "3m": null
    },
    "excess": {
     "1d": -0.1176,
     "5d": -0.1281,
-    "1m": null,
+    "1m": -0.3274,
     "3m": null
    }
   },
@@ -3894,13 +4248,13 @@
    "returns": {
     "1d": -0.0112,
     "5d": -0.0467,
-    "1m": null,
+    "1m": 0.1223,
     "3m": null
    },
    "excess": {
     "1d": -0.0134,
     "5d": -0.0209,
-    "1m": null,
+    "1m": 0.1219,
     "3m": null
    }
   },
@@ -3915,13 +4269,13 @@
    "returns": {
     "1d": -0.0154,
     "5d": -0.0379,
-    "1m": null,
+    "1m": -0.0126,
     "3m": null
    },
    "excess": {
     "1d": -0.0177,
     "5d": -0.0122,
-    "1m": null,
+    "1m": -0.0131,
     "3m": null
    }
   },
@@ -3936,13 +4290,13 @@
    "returns": {
     "1d": -0.0299,
     "5d": -0.0646,
-    "1m": null,
+    "1m": -0.0897,
     "3m": null
    },
    "excess": {
     "1d": -0.0321,
     "5d": -0.0388,
-    "1m": null,
+    "1m": -0.0901,
     "3m": null
    }
   },
@@ -3957,13 +4311,13 @@
    "returns": {
     "1d": -0.0332,
     "5d": -0.0768,
-    "1m": null,
+    "1m": -0.0768,
     "3m": null
    },
    "excess": {
     "1d": -0.0354,
     "5d": -0.051,
-    "1m": null,
+    "1m": -0.0772,
     "3m": null
    }
   },
@@ -3978,13 +4332,13 @@
    "returns": {
     "1d": -0.0846,
     "5d": -0.1679,
-    "1m": null,
+    "1m": -0.1102,
     "3m": null
    },
    "excess": {
     "1d": -0.0868,
     "5d": -0.1422,
-    "1m": null,
+    "1m": -0.1107,
     "3m": null
    }
   },
@@ -4010,13 +4364,13 @@
    "returns": {
     "1d": -0.0405,
     "5d": -0.0486,
-    "1m": null,
+    "1m": -0.0919,
     "3m": null
    },
    "excess": {
     "1d": -0.0483,
     "5d": -0.0419,
-    "1m": null,
+    "1m": -0.1094,
     "3m": null
    }
   },
@@ -4031,13 +4385,13 @@
    "returns": {
     "1d": 0.036,
     "5d": 0.0088,
-    "1m": null,
+    "1m": 0.0537,
     "3m": null
    },
    "excess": {
     "1d": 0.0283,
     "5d": 0.0156,
-    "1m": null,
+    "1m": 0.0362,
     "3m": null
    }
   },
@@ -4052,13 +4406,13 @@
    "returns": {
     "1d": 0.0,
     "5d": -0.0862,
-    "1m": null,
+    "1m": -0.1379,
     "3m": null
    },
    "excess": {
     "1d": -0.0077,
     "5d": -0.0795,
-    "1m": null,
+    "1m": -0.1554,
     "3m": null
    }
   },
@@ -4073,13 +4427,13 @@
    "returns": {
     "1d": -0.0625,
     "5d": 0.0391,
-    "1m": null,
+    "1m": -0.0078,
     "3m": null
    },
    "excess": {
     "1d": -0.0702,
     "5d": 0.0458,
-    "1m": null,
+    "1m": -0.0253,
     "3m": null
    }
   },
@@ -4094,13 +4448,13 @@
    "returns": {
     "1d": 0.0321,
     "5d": -0.0202,
-    "1m": null,
+    "1m": -0.0129,
     "3m": null
    },
    "excess": {
     "1d": 0.0244,
     "5d": -0.0135,
-    "1m": null,
+    "1m": -0.0304,
     "3m": null
    }
   },
@@ -4115,13 +4469,13 @@
    "returns": {
     "1d": 0.027,
     "5d": 0.0956,
-    "1m": null,
+    "1m": 0.1054,
     "3m": null
    },
    "excess": {
     "1d": 0.0192,
     "5d": 0.1023,
-    "1m": null,
+    "1m": 0.0879,
     "3m": null
    }
   },
@@ -4136,13 +4490,13 @@
    "returns": {
     "1d": -0.2105,
     "5d": -0.3421,
-    "1m": null,
+    "1m": -0.3947,
     "3m": null
    },
    "excess": {
     "1d": -0.2183,
     "5d": -0.3354,
-    "1m": null,
+    "1m": -0.4122,
     "3m": null
    }
   },
@@ -4157,13 +4511,13 @@
    "returns": {
     "1d": -0.0595,
     "5d": -0.0298,
-    "1m": null,
+    "1m": -0.0416,
     "3m": null
    },
    "excess": {
     "1d": -0.0672,
     "5d": -0.023,
-    "1m": null,
+    "1m": -0.0591,
     "3m": null
    }
   },
@@ -4178,13 +4532,13 @@
    "returns": {
     "1d": -0.0449,
     "5d": -0.0774,
-    "1m": null,
+    "1m": -0.135,
     "3m": null
    },
    "excess": {
     "1d": -0.0526,
     "5d": -0.0707,
-    "1m": null,
+    "1m": -0.1524,
     "3m": null
    }
   },
@@ -4199,13 +4553,13 @@
    "returns": {
     "1d": 0.0429,
     "5d": 0.0429,
-    "1m": null,
+    "1m": 0.0001,
     "3m": null
    },
    "excess": {
     "1d": 0.0351,
     "5d": 0.0496,
-    "1m": null,
+    "1m": -0.0173,
     "3m": null
    }
   },
@@ -4220,13 +4574,13 @@
    "returns": {
     "1d": -0.0493,
     "5d": -0.0769,
-    "1m": null,
+    "1m": -0.1106,
     "3m": null
    },
    "excess": {
     "1d": -0.057,
     "5d": -0.0702,
-    "1m": null,
+    "1m": -0.128,
     "3m": null
    }
   },
@@ -4241,13 +4595,13 @@
    "returns": {
     "1d": 0.0005,
     "5d": -0.0742,
-    "1m": null,
+    "1m": -0.0808,
     "3m": null
    },
    "excess": {
     "1d": -0.0072,
     "5d": -0.0675,
-    "1m": null,
+    "1m": -0.0982,
     "3m": null
    }
   },
@@ -12647,13 +13001,13 @@
     "1d": 0.055,
     "5d": 0.1326,
     "1m": -0.0105,
-    "3m": null
+    "3m": -0.132
    },
    "excess": {
     "1d": 0.0513,
     "5d": 0.1251,
     "1m": -0.0188,
-    "3m": null
+    "3m": -0.1361
    }
   },
   {
@@ -12668,13 +13022,13 @@
     "1d": -0.0179,
     "5d": -0.0179,
     "1m": 0.0,
-    "3m": null
+    "3m": -0.0357
    },
    "excess": {
     "1d": -0.0216,
     "5d": -0.0254,
     "1m": -0.0083,
-    "3m": null
+    "3m": -0.0399
    }
   },
   {
@@ -12710,13 +13064,13 @@
     "1d": -0.3236,
     "5d": -0.3511,
     "1m": -0.3923,
-    "3m": null
+    "3m": -0.394
    },
    "excess": {
     "1d": -0.3273,
     "5d": -0.3586,
     "1m": -0.4006,
-    "3m": null
+    "3m": -0.3982
    }
   },
   {
@@ -12731,13 +13085,13 @@
     "1d": -0.0435,
     "5d": -0.0435,
     "1m": 0.0145,
-    "3m": null
+    "3m": 0.0669
    },
    "excess": {
     "1d": -0.0472,
     "5d": -0.051,
     "1m": 0.0062,
-    "3m": null
+    "3m": 0.0627
    }
   },
   {
@@ -12773,13 +13127,13 @@
     "1d": 0.1682,
     "5d": 0.1168,
     "1m": 0.0748,
-    "3m": null
+    "3m": -0.1766
    },
    "excess": {
     "1d": 0.1645,
     "5d": 0.1093,
     "1m": 0.0665,
-    "3m": null
+    "3m": -0.1808
    }
   },
   {
@@ -12815,13 +13169,13 @@
     "1d": -0.0777,
     "5d": -0.0291,
     "1m": -0.0631,
-    "3m": null
+    "3m": -0.1796
    },
    "excess": {
     "1d": -0.0814,
     "5d": -0.0366,
     "1m": -0.0714,
-    "3m": null
+    "3m": -0.1838
    }
   },
   {
@@ -12836,13 +13190,13 @@
     "1d": -0.0577,
     "5d": -0.0385,
     "1m": -0.1731,
-    "3m": null
+    "3m": -0.3169
    },
    "excess": {
     "1d": -0.0614,
     "5d": -0.046,
     "1m": -0.1814,
-    "3m": null
+    "3m": -0.3211
    }
   },
   {
@@ -12878,13 +13232,13 @@
     "1d": 0.0512,
     "5d": 0.0605,
     "1m": 0.0235,
-    "3m": null
+    "3m": 0.0561
    },
    "excess": {
     "1d": 0.0475,
     "5d": 0.053,
     "1m": 0.0152,
-    "3m": null
+    "3m": 0.0519
    }
   },
   {
@@ -12899,13 +13253,13 @@
     "1d": -0.0028,
     "5d": 0.0228,
     "1m": 0.0071,
-    "3m": null
+    "3m": 0.152
    },
    "excess": {
     "1d": -0.0065,
     "5d": 0.0153,
     "1m": -0.0012,
-    "3m": null
+    "3m": 0.1478
    }
   },
   {
@@ -12920,13 +13274,13 @@
     "1d": 0.1622,
     "5d": 0.2162,
     "1m": 0.0541,
-    "3m": null
+    "3m": -0.5676
    },
    "excess": {
     "1d": 0.1655,
     "5d": 0.2097,
     "1m": 0.0554,
-    "3m": null
+    "3m": -0.5846
    }
   },
   {
@@ -12941,13 +13295,13 @@
     "1d": 0.124,
     "5d": 0.1473,
     "1m": 0.3178,
-    "3m": null
+    "3m": 0.8605
    },
    "excess": {
     "1d": 0.1274,
     "5d": 0.1408,
     "1m": 0.3192,
-    "3m": null
+    "3m": 0.8434
    }
   },
   {
@@ -12962,13 +13316,13 @@
     "1d": -0.0469,
     "5d": -0.0547,
     "1m": -0.0781,
-    "3m": null
+    "3m": -0.2578
    },
    "excess": {
     "1d": -0.0435,
     "5d": -0.0612,
     "1m": -0.0768,
-    "3m": null
+    "3m": -0.2748
    }
   },
   {
@@ -12983,13 +13337,13 @@
     "1d": -0.0707,
     "5d": 0.0182,
     "1m": -0.0455,
-    "3m": null
+    "3m": -0.0404
    },
    "excess": {
     "1d": -0.0673,
     "5d": 0.0117,
     "1m": -0.0441,
-    "3m": null
+    "3m": -0.0574
    }
   },
   {
@@ -13004,13 +13358,13 @@
     "1d": 0.0526,
     "5d": 0.1696,
     "1m": 0.0877,
-    "3m": null
+    "3m": -0.1575
    },
    "excess": {
     "1d": 0.056,
     "5d": 0.1631,
     "1m": 0.0891,
-    "3m": null
+    "3m": -0.1746
    }
   },
   {
@@ -13025,13 +13379,13 @@
     "1d": -0.075,
     "5d": -0.175,
     "1m": -0.1,
-    "3m": null
+    "3m": -0.4
    },
    "excess": {
     "1d": -0.0716,
     "5d": -0.1815,
     "1m": -0.0986,
-    "3m": null
+    "3m": -0.417
    }
   },
   {
@@ -13046,13 +13400,13 @@
     "1d": -0.0385,
     "5d": 0.0,
     "1m": -0.0538,
-    "3m": null
+    "3m": -0.1769
    },
    "excess": {
     "1d": -0.0351,
     "5d": -0.0065,
     "1m": -0.0525,
-    "3m": null
+    "3m": -0.1939
    }
   },
   {
@@ -13067,13 +13421,13 @@
     "1d": 0.0101,
     "5d": 0.0101,
     "1m": 0.0669,
-    "3m": null
+    "3m": -0.0953
    },
    "excess": {
     "1d": 0.0135,
     "5d": 0.0036,
     "1m": 0.0683,
-    "3m": null
+    "3m": -0.1123
    }
   },
   {
@@ -13088,13 +13442,13 @@
     "1d": 0.0692,
     "5d": 0.0535,
     "1m": -0.2358,
-    "3m": null
+    "3m": -0.4497
    },
    "excess": {
     "1d": 0.0725,
     "5d": 0.047,
     "1m": -0.2345,
-    "3m": null
+    "3m": -0.4667
    }
   },
   {
@@ -13109,13 +13463,13 @@
     "1d": 0.052,
     "5d": 0.032,
     "1m": 0.0282,
-    "3m": null
+    "3m": 0.0282
    },
    "excess": {
     "1d": 0.0554,
     "5d": 0.0255,
     "1m": 0.0295,
-    "3m": null
+    "3m": 0.0111
    }
   },
   {
@@ -13130,13 +13484,13 @@
     "1d": 0.0,
     "5d": 0.0,
     "1m": 0.0,
-    "3m": null
+    "3m": -0.2162
    },
    "excess": {
     "1d": 0.0034,
     "5d": -0.0065,
     "1m": 0.0014,
-    "3m": null
+    "3m": -0.2332
    }
   },
   {
@@ -13151,13 +13505,13 @@
     "1d": 0.0187,
     "5d": 0.1168,
     "1m": 0.0561,
-    "3m": null
+    "3m": -0.0698
    },
    "excess": {
     "1d": 0.0221,
     "5d": 0.1103,
     "1m": 0.0574,
-    "3m": null
+    "3m": -0.0869
    }
   },
   {
@@ -13172,13 +13526,13 @@
     "1d": 0.0357,
     "5d": 0.125,
     "1m": 0.375,
-    "3m": null
+    "3m": 0.0179
    },
    "excess": {
     "1d": 0.0391,
     "5d": 0.1185,
     "1m": 0.3764,
-    "3m": null
+    "3m": 0.0008
    }
   },
   {
@@ -13193,13 +13547,13 @@
     "1d": 0.0251,
     "5d": 0.0503,
     "1m": 0.0755,
-    "3m": null
+    "3m": -0.0642
    },
    "excess": {
     "1d": 0.0285,
     "5d": 0.0438,
     "1m": 0.0769,
-    "3m": null
+    "3m": -0.0812
    }
   },
   {
@@ -13214,13 +13568,13 @@
     "1d": 0.027,
     "5d": 0.0954,
     "1m": 0.1001,
-    "3m": null
+    "3m": 0.0876
    },
    "excess": {
     "1d": 0.0303,
     "5d": 0.0889,
     "1m": 0.1014,
-    "3m": null
+    "3m": 0.0706
    }
   },
   {
@@ -13235,13 +13589,13 @@
     "1d": -0.0316,
     "5d": -0.0316,
     "1m": -0.0355,
-    "3m": null
+    "3m": 0.074
    },
    "excess": {
     "1d": -0.0282,
     "5d": -0.0381,
     "1m": -0.0341,
-    "3m": null
+    "3m": 0.057
    }
   },
   {
@@ -13256,13 +13610,13 @@
     "1d": 0.0387,
     "5d": 0.2629,
     "1m": 0.196,
-    "3m": null
+    "3m": 0.3123
    },
    "excess": {
     "1d": 0.0421,
     "5d": 0.2564,
     "1m": 0.1973,
-    "3m": null
+    "3m": 0.2953
    }
   },
   {
@@ -13277,13 +13631,13 @@
     "1d": -0.0361,
     "5d": 0.1551,
     "1m": 0.1217,
-    "3m": null
+    "3m": 0.0228
    },
    "excess": {
     "1d": -0.0327,
     "5d": 0.1486,
     "1m": 0.123,
-    "3m": null
+    "3m": 0.0057
    }
   },
   {
@@ -13298,13 +13652,13 @@
     "1d": -0.0122,
     "5d": -0.083,
     "1m": -0.0818,
-    "3m": null
+    "3m": -0.2357
    },
    "excess": {
     "1d": -0.0088,
     "5d": -0.0895,
     "1m": -0.0804,
-    "3m": null
+    "3m": -0.2527
    }
   },
   {
@@ -13340,13 +13694,13 @@
     "1d": 0.0381,
     "5d": 0.0676,
     "1m": 0.0272,
-    "3m": null
+    "3m": 0.2349
    },
    "excess": {
     "1d": 0.0349,
     "5d": 0.0659,
     "1m": 0.0249,
-    "3m": null
+    "3m": 0.2052
    }
   },
   {
@@ -13361,13 +13715,13 @@
     "1d": -0.0309,
     "5d": -0.0123,
     "1m": 0.019,
-    "3m": null
+    "3m": -0.0366
    },
    "excess": {
     "1d": -0.0341,
     "5d": -0.0141,
     "1m": 0.0167,
-    "3m": null
+    "3m": -0.0663
    }
   },
   {
@@ -13382,13 +13736,13 @@
     "1d": -0.04,
     "5d": 0.02,
     "1m": 0.1,
-    "3m": null
+    "3m": 0.02
    },
    "excess": {
     "1d": -0.0432,
     "5d": 0.0183,
     "1m": 0.0977,
-    "3m": null
+    "3m": -0.0097
    }
   },
   {
@@ -13403,13 +13757,13 @@
     "1d": 0.0588,
     "5d": -0.1078,
     "1m": -0.2549,
-    "3m": null
+    "3m": -0.5
    },
    "excess": {
     "1d": 0.0556,
     "5d": -0.1096,
     "1m": -0.2572,
-    "3m": null
+    "3m": -0.5297
    }
   },
   {
@@ -13424,13 +13778,13 @@
     "1d": -0.0378,
     "5d": -0.1259,
     "1m": -0.2,
-    "3m": null
+    "3m": -0.1888
    },
    "excess": {
     "1d": -0.041,
     "5d": -0.1276,
     "1m": -0.2023,
-    "3m": null
+    "3m": -0.2185
    }
   },
   {
@@ -13445,13 +13799,13 @@
     "1d": -0.1872,
     "5d": -0.1634,
     "1m": -0.1187,
-    "3m": null
+    "3m": -0.0586
    },
    "excess": {
     "1d": -0.1904,
     "5d": -0.1651,
     "1m": -0.1209,
-    "3m": null
+    "3m": -0.0883
    }
   },
   {
@@ -13466,13 +13820,13 @@
     "1d": 0.0274,
     "5d": 0.0274,
     "1m": 0.0274,
-    "3m": null
+    "3m": -0.0274
    },
    "excess": {
     "1d": 0.0242,
     "5d": 0.0257,
     "1m": 0.0251,
-    "3m": null
+    "3m": -0.0571
    }
   },
   {
@@ -13487,13 +13841,13 @@
     "1d": 0.0843,
     "5d": 0.1665,
     "1m": 0.0192,
-    "3m": null
+    "3m": -0.0222
    },
    "excess": {
     "1d": 0.0811,
     "5d": 0.1648,
     "1m": 0.017,
-    "3m": null
+    "3m": -0.0519
    }
   },
   {
@@ -13508,13 +13862,13 @@
     "1d": -0.0164,
     "5d": 0.002,
     "1m": -0.045,
-    "3m": null
+    "3m": -0.1656
    },
    "excess": {
     "1d": -0.0196,
     "5d": 0.0003,
     "1m": -0.0472,
-    "3m": null
+    "3m": -0.1953
    }
   },
   {
@@ -13529,13 +13883,13 @@
     "1d": -0.1254,
     "5d": -0.1548,
     "1m": -0.2316,
-    "3m": null
+    "3m": -0.1186
    },
    "excess": {
     "1d": -0.1286,
     "5d": -0.1565,
     "1m": -0.2339,
-    "3m": null
+    "3m": -0.1483
    }
   },
   {
@@ -15625,71 +15979,71 @@
  "summary": {
   "STRONGLY_AHEAD": {
    "1d": {
-    "n": 182,
-    "avg_return": 0.0317,
-    "avg_excess": 0.0316,
-    "median_excess": 0.0202,
-    "hit_rate": 0.709
+    "n": 185,
+    "avg_return": 0.0318,
+    "avg_excess": 0.0318,
+    "median_excess": 0.0205,
+    "hit_rate": 0.708
    },
    "5d": {
-    "n": 174,
-    "avg_return": 0.0295,
+    "n": 180,
+    "avg_return": 0.0293,
     "avg_excess": 0.0287,
     "median_excess": 0.024,
-    "hit_rate": 0.621
+    "hit_rate": 0.622
    },
    "1m": {
-    "n": 137,
-    "avg_return": 0.01,
-    "avg_excess": 0.0119,
-    "median_excess": 0.0027,
-    "hit_rate": 0.511
+    "n": 145,
+    "avg_return": 0.0075,
+    "avg_excess": 0.0089,
+    "median_excess": -0.0025,
+    "hit_rate": 0.497
    },
    "3m": {
-    "n": 33,
-    "avg_return": -0.0489,
-    "avg_excess": -0.0414,
-    "median_excess": -0.0225,
-    "hit_rate": 0.455
+    "n": 41,
+    "avg_return": -0.0382,
+    "avg_excess": -0.0357,
+    "median_excess": -0.0442,
+    "hit_rate": 0.439
    }
   },
   "AHEAD": {
    "1d": {
-    "n": 335,
-    "avg_return": 0.0081,
-    "avg_excess": 0.008,
-    "median_excess": 0.0045,
-    "hit_rate": 0.567
+    "n": 345,
+    "avg_return": 0.0063,
+    "avg_excess": 0.0063,
+    "median_excess": 0.004,
+    "hit_rate": 0.562
    },
    "5d": {
-    "n": 321,
-    "avg_return": 0.0061,
-    "avg_excess": 0.0072,
+    "n": 325,
+    "avg_return": 0.0064,
+    "avg_excess": 0.0075,
     "median_excess": 0.0046,
     "hit_rate": 0.523
    },
    "1m": {
-    "n": 244,
-    "avg_return": -0.0103,
-    "avg_excess": -0.0089,
-    "median_excess": -0.0052,
-    "hit_rate": 0.467
+    "n": 262,
+    "avg_return": -0.0099,
+    "avg_excess": -0.0087,
+    "median_excess": -0.0059,
+    "hit_rate": 0.466
    },
    "3m": {
-    "n": 38,
-    "avg_return": -0.0712,
-    "avg_excess": -0.0717,
-    "median_excess": -0.067,
-    "hit_rate": 0.263
+    "n": 59,
+    "avg_return": -0.0854,
+    "avg_excess": -0.0917,
+    "median_excess": -0.074,
+    "hit_rate": 0.254
    }
   },
   "MIXED": {
    "1d": {
-    "n": 74,
-    "avg_return": -0.0603,
-    "avg_excess": -0.0605,
-    "median_excess": -0.0356,
-    "hit_rate": 0.284
+    "n": 78,
+    "avg_return": -0.0604,
+    "avg_excess": -0.0601,
+    "median_excess": -0.0328,
+    "hit_rate": 0.282
    },
    "5d": {
     "n": 72,
@@ -15699,48 +16053,48 @@
     "hit_rate": 0.333
    },
    "1m": {
-    "n": 59,
+    "n": 60,
     "avg_return": -0.0877,
-    "avg_excess": -0.0864,
-    "median_excess": -0.0655,
-    "hit_rate": 0.271
+    "avg_excess": -0.0865,
+    "median_excess": -0.0672,
+    "hit_rate": 0.267
    },
    "3m": {
-    "n": 10,
-    "avg_return": -0.256,
-    "avg_excess": -0.2456,
-    "median_excess": -0.2288,
-    "hit_rate": 0.2
+    "n": 16,
+    "avg_return": -0.2155,
+    "avg_excess": -0.2138,
+    "median_excess": -0.1595,
+    "hit_rate": 0.25
    }
   },
   "BELOW": {
    "1d": {
-    "n": 120,
-    "avg_return": -0.1376,
-    "avg_excess": -0.1378,
-    "median_excess": -0.0866,
-    "hit_rate": 0.175
+    "n": 123,
+    "avg_return": -0.1425,
+    "avg_excess": -0.1425,
+    "median_excess": -0.0868,
+    "hit_rate": 0.179
    },
    "5d": {
-    "n": 114,
-    "avg_return": -0.1583,
-    "avg_excess": -0.1592,
-    "median_excess": -0.0989,
-    "hit_rate": 0.193
+    "n": 120,
+    "avg_return": -0.1542,
+    "avg_excess": -0.155,
+    "median_excess": -0.0975,
+    "hit_rate": 0.208
    },
    "1m": {
-    "n": 80,
-    "avg_return": -0.1761,
-    "avg_excess": -0.176,
-    "median_excess": -0.1152,
-    "hit_rate": 0.25
+    "n": 86,
+    "avg_return": -0.1757,
+    "avg_excess": -0.1764,
+    "median_excess": -0.1308,
+    "hit_rate": 0.233
    },
    "3m": {
-    "n": 11,
-    "avg_return": -0.4004,
-    "avg_excess": -0.3942,
-    "median_excess": -0.2502,
-    "hit_rate": 0.091
+    "n": 14,
+    "avg_return": -0.3131,
+    "avg_excess": -0.3137,
+    "median_excess": -0.2291,
+    "hit_rate": 0.143
    }
   }
  },
@@ -15777,24 +16131,16 @@
   "ADS",
   "AIRA",
   "ALH",
-  "CHRT",
   "COOK",
   "EQIP",
   "FNEWS",
-  "FXPO",
   "HEY1",
   "HLPD",
-  "HSP",
-  "IHP",
-  "JCGI",
   "MARU",
   "MCJ",
   "PBX",
-  "PROC",
   "SHPP",
   "SNOX",
-  "STEM",
-  "SVNS",
   "TTA",
   "UNTU",
   "ZCC"
