@@ -859,6 +859,20 @@
    "shares": 695620,
    "price_per_share_gbp": null,
    "total_value_gbp": 3965.15
+  },
+  {
+   "id": "9931986",
+   "time": "17 Dec 2026 02:01 PM",
+   "company": "BlackRock Smaller Companies Trust",
+   "ticker": "BRSC",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/prn/blackrock-smaller-companies-trust--brsc/director-pdmr-shareholding/9931986",
+   "director_name": "Mark Little",
+   "role": "Non-Executive Director",
+   "direction": "buy",
+   "shares": 22,
+   "price_per_share_gbp": 2.6677,
+   "total_value_gbp": 58.6894
   }
  ]
 }
