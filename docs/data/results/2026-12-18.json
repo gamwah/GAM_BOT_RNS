@@ -409,6 +409,55 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9934258",
+   "time": "18 Dec 2026 12:30 PM",
+   "company": "Kropz",
+   "ticker": "KRPZ",
+   "headline": "Final Audited Results and Restoration of Trading",
+   "url": "https://www.investegate.co.uk/announcement/rns/kropz--krpz/final-audited-results-and-restoration-of-trading/9934258",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "The Elandsfontein mine continued to progress through its production ramp-up phase and faced further challenges as it progressed towards full production. An impairment was recognised in relation to the mine for the current financial year ended 31 March 2026.",
+   "summary": "Kropz reported final audited results for the year ended 31 March 2026. The company achieved record monthly production at Elandsfontein (40,792 tonnes in March 2026) with full-year production of 381,755 tonnes (up from 309,959 tonnes prior year) and sales of 340,958 tonnes (up from 316,861 tonnes prior year). However, an impairment charge was recognised on the mine, production ramp-up faced challenges, and sales prices were below market due to discounted pricing strategy for market share gains and lower grade production. The Hinda project remains in development stage. No explicit comparison to market expectations, guidance targets, or analyst forecasts is provided in the announcement.",
+   "metrics_ahead": [
+    "production volumes increased year-on-year",
+    "record monthly production achieved in March 2026",
+    "new Nanophos revenue stream identified generating US$0.5m sales"
+   ],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9934324",
+   "time": "18 Dec 2026 01:00 PM",
+   "company": "SDIC POWER HOLDINGS CO., LTD",
+   "ticker": "SDIC",
+   "headline": "Announcement of Poll Results of 2026 Fifth EGM",
+   "url": "https://www.investegate.co.uk/announcement/rns/sdic-power-holdings-co-ltd--sdic/announcement-of-poll-results-of-2026-fifth-egm/9934324",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "The convening, holding and voting of the meeting complied with the relevant provisions of the Company Law and the Articles of Association of the Company.",
+   "summary": "This announcement reports the results of an Extraordinary General Meeting held on 18 December 2026. The document contains voting results on four routine corporate governance matters: revision of director remuneration measures, renewal of accounting firms, payment of directors' remuneration, and clarification of vice chairman compensation. All proposals passed with overwhelming shareholder approval (99.94%-99.96% in favour). No financial performance metrics, operational results, or guidance comparisons to expectations are provided in this announcement.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9934327",
+   "time": "18 Dec 2026 01:00 PM",
+   "company": "ALT Resources PLC",
+   "ticker": "ALTR",
+   "headline": "Schedule One Update - ALT Resources PLC",
+   "url": "https://www.investegate.co.uk/announcement/rns/alt-resources-plc--altr/schedule-one-update-alt-resources-plc-/9934327",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "ALT Resources PLC (LSE:ALTR) is a UK incorporated growth-focused mining royalty and streaming company which aims to provide alternative finance to the mid-tier mining sector.",
+   "summary": "This is an AIM admission announcement for ALT Resources PLC, a newly-listing mining royalty and streaming company. The announcement details the company's business model, strategy, and initial transaction (Freedom gold mine acquisition). No financial results or performance metrics are reported, and no comparison to expectations is made. This is a pre-admission regulatory filing with business description rather than a results announcement.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -635,6 +684,76 @@
    "shares": 13177,
    "price_per_share_gbp": 1.1383,
    "total_value_gbp": 15000.0
+  },
+  {
+   "id": "9934251",
+   "time": "18 Dec 2026 12:24 PM",
+   "company": "Drax Group",
+   "ticker": "DRX",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/drax-group--drx/director-pdmr-shareholding/9934251",
+   "director_name": "Joep van Beurden",
+   "role": "Non-executive Director",
+   "direction": "buy",
+   "shares": 10000,
+   "price_per_share_gbp": 8.39935,
+   "total_value_gbp": 83993.5
+  },
+  {
+   "id": "9934273",
+   "time": "18 Dec 2026 12:36 PM",
+   "company": "Jpmorgan Uk Small Cap Growth & Income",
+   "ticker": "JUGI",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/jpmorgan-uk-small-cap-growth-income--jugi/director-pdmr-shareholding/9934273",
+   "director_name": "Gordon Humphries",
+   "role": "Director",
+   "direction": "other",
+   "shares": 4678,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
+  },
+  {
+   "id": "9934295",
+   "time": "18 Dec 2026 12:45 PM",
+   "company": "United Utilities Group",
+   "ticker": "UU.",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/united-utilities-group--uu./director-pdmr-shareholding/9934295",
+   "director_name": "Mrs L Bullock",
+   "role": "PCA of James Bullock, Regulation and Compliance Director/PDMR",
+   "direction": "sell",
+   "shares": 7534,
+   "price_per_share_gbp": 15.27298,
+   "total_value_gbp": 115066.63
+  },
+  {
+   "id": "9934300",
+   "time": "18 Dec 2026 12:46 PM",
+   "company": "Jpmorgan Uk Small Cap Growth & Income",
+   "ticker": "JUGI",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/jpmorgan-uk-small-cap-growth-income--jugi/director-pdmr-shareholding/9934300",
+   "director_name": "Linda Anne Humphries",
+   "role": "PCA",
+   "direction": "other",
+   "shares": 5811,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
+  },
+  {
+   "id": "9934339",
+   "time": "18 Dec 2026 01:05 PM",
+   "company": "Jpmorgan Uk Small Cap Growth & Income",
+   "ticker": "JUGI",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/jpmorgan-uk-small-cap-growth-income--jugi/director-pdmr-shareholding/9934339",
+   "director_name": "Dr Emma Humphries",
+   "role": "PCA",
+   "direction": "other",
+   "shares": 730,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
   }
  ]
 }
