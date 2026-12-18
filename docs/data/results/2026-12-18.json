@@ -458,6 +458,51 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9934379",
+   "time": "18 Dec 2026 01:22 PM",
+   "company": "EnergyPathways plc",
+   "ticker": "EPP",
+   "headline": "Supportive Government Policy Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/energypathways-plc--epp/supportive-government-policy-update-/9934379",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "This is a landmark policy development for investment in critical national energy infrastructure which is urgently needed to make the UK's energy supply more affordable and secure.",
+   "summary": "EnergyPathways announced that the UK Government has published a supportive gas policy paper introducing a cap-and-floor scheme for gas infrastructure, including storage. The MESH Project has been designated as a project of 'national significance' and the policy provides the financial support mechanism the company has advocated for. The announcement represents a milestone for the company's development plans with first operations targeted for 2031. However, no financial results, operational metrics, or performance comparisons to expectations are disclosed. This is a policy update rather than a results announcement, so there is no basis for assessing performance versus expectations.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9934435",
+   "time": "18 Dec 2026 01:57 PM",
+   "company": "CAB Payments Holdings 1/3P (WI)",
+   "ticker": "CABP",
+   "headline": "Offer Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/offer-update/9934435",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Helios Consortium holds or controls, or has received valid acceptances in excess of 75 per cent. and intends to delist the CAB Payments shares",
+   "summary": "This is an offer update announcement regarding Helios Investment Partners' acquisition of CAB Payments Holdings plc. The announcement details the takeover progress (77.53% acceptances as of 17 December 2026) and delisting procedures. No operational performance metrics, financial results, or guidance versus expectations are discussed in this announcement. This is a corporate transaction/bid update document, not an earnings or trading statement.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9934444",
+   "time": "18 Dec 2026 02:00 PM",
+   "company": "Wise Class A",
+   "ticker": "WISE",
+   "headline": "Notice of Q3 FY27 Revenue Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/wise-class-a--wise/notice-of-q3-fy27-revenue-update/9934444",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Wise announces date for Q3 FY27 Revenue Update",
+   "summary": "This is an announcement of the date and time for Wise's Q3 FY2027 revenue update, scheduled for January 21, 2027. No actual results, performance metrics, or guidance comparisons are provided in this announcement. The company simply states when it will release its quarterly revenue update and host a conference call. There is no comparison to expectations or any performance commentary.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -754,6 +799,76 @@
    "shares": 730,
    "price_per_share_gbp": null,
    "total_value_gbp": null
+  },
+  {
+   "id": "9934389",
+   "time": "18 Dec 2026 01:28 PM",
+   "company": "Victorian Plumbing Group",
+   "ticker": "VIC",
+   "headline": "Director/PDMR Dealings",
+   "url": "https://www.investegate.co.uk/announcement/rns/victorian-plumbing-group--vic/director-pdmr-dealings/9934389",
+   "director_name": "Daniel Barton",
+   "role": "Chief Financial Officer",
+   "direction": "other",
+   "shares": 682440,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
+  },
+  {
+   "id": "9934440",
+   "time": "18 Dec 2026 02:00 PM",
+   "company": "Coca-Cola HBC AG (CDI)",
+   "ticker": "CCH",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/coca-cola-hbc-ag-cdi---cch/director-pdmr-shareholding/9934440",
+   "director_name": "Zoran Bogdanovic",
+   "role": "Chief Executive Officer",
+   "direction": "other",
+   "shares": 118547,
+   "price_per_share_gbp": 45.50416,
+   "total_value_gbp": 5394.38
+  },
+  {
+   "id": "9934443",
+   "time": "18 Dec 2026 02:00 PM",
+   "company": "Jupiter Fund Management",
+   "ticker": "JUP",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/jupiter-fund-management--jup/director-pdmr-shareholding/9934443",
+   "director_name": "Wayne Mepham",
+   "role": "Chief Financial & Operating Officer",
+   "direction": "sell",
+   "shares": 322988,
+   "price_per_share_gbp": 1.800885,
+   "total_value_gbp": 581885.47
+  },
+  {
+   "id": "9934468",
+   "time": "18 Dec 2026 02:07 PM",
+   "company": "Severfield",
+   "ticker": "SFR",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/severfield--sfr/director-pdmr-shareholding/9934468",
+   "director_name": "Stephen O'Rourke",
+   "role": "UK Business Leader",
+   "direction": "buy",
+   "shares": 29034,
+   "price_per_share_gbp": 0.514,
+   "total_value_gbp": 14923.48
+  },
+  {
+   "id": "9934472",
+   "time": "18 Dec 2026 02:08 PM",
+   "company": "Victrex plc",
+   "ticker": "VCT",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/victrex-plc--vct/director-pdmr-shareholding/9934472",
+   "director_name": "Andrew Ng",
+   "role": "Chief Commercial Officer",
+   "direction": "buy",
+   "shares": 961,
+   "price_per_share_gbp": 10.26,
+   "total_value_gbp": 9859.86
   }
  ]
 }
