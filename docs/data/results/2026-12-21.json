@@ -643,6 +643,36 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9937286",
+   "time": "21 Dec 2026 04:00 PM",
+   "company": "Beacon Rise Holdings",
+   "ticker": "BRS",
+   "headline": "Statement re: Update on Proposed Transaction",
+   "url": "https://www.investegate.co.uk/announcement/rns/beacon-rise-holdings--brs/statement-re-update-on-proposed-transaction/9937286",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "The Company now expects cancellation under Rule 21.2.17R of the FCA's UK Listing Rules to take place at on or around 29th January 2027.",
+   "summary": "This is a corporate transaction update regarding proposed delisting from the Official List and admission to AIM, along with a proposed acquisition of Dr Kerry Sissins Chiropractor Limited. The announcement provides procedural updates on timing and delays in the fundraising process, but contains no financial results, performance metrics, or comparisons to expectations. No guidance on future performance or results is provided.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9937344",
+   "time": "21 Dec 2026 04:45 PM",
+   "company": "ASM International NV",
+   "ticker": "0NX3",
+   "headline": "ASM share buyback update December 14 – 18, 20...",
+   "url": "https://www.investegate.co.uk/announcement/gnw/asm-international-nv--0nx3/asm-share-buyback-update-december-14-18-20-/9937344",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "ASM International N.V. reports the following transactions, conducted under ASM's current share buyback program.",
+   "summary": "This is a routine share buyback update reporting transactions conducted December 14-18, 2026 under ASM's €300 million buyback program. The announcement provides transactional details only (13,727 shares repurchased at an average price of €613.10, representing 18.0% of the total program to date). No performance metrics, guidance, or comparison to expectations are provided.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -897,6 +927,48 @@
    "shares": 1792,
    "price_per_share_gbp": 38.52,
    "total_value_gbp": 69062.14
+  },
+  {
+   "id": "9937277",
+   "time": "21 Dec 2026 03:56 PM",
+   "company": "NCC Group",
+   "ticker": "NCC",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/ncc-group--ncc/director-pdmr-shareholding/9937277",
+   "director_name": "Angela Brown",
+   "role": "Chief Marketing Officer / PDMR",
+   "direction": "buy",
+   "shares": 105,
+   "price_per_share_gbp": 1.5673,
+   "total_value_gbp": 164.5665
+  },
+  {
+   "id": "9937335",
+   "time": "21 Dec 2026 04:35 PM",
+   "company": "Associated British Foods",
+   "ticker": "ABF",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/associated-british-foods--abf/director-pdmr-shareholding/9937335",
+   "director_name": "George Weston",
+   "role": "Chief Executive",
+   "direction": "other",
+   "shares": 92842,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
+  },
+  {
+   "id": "9937342",
+   "time": "21 Dec 2026 04:43 PM",
+   "company": "SSE",
+   "ticker": "SSE",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/sse--sse/director-pdmr-shareholding/9937342",
+   "director_name": "Barry O'Regan",
+   "role": "Director",
+   "direction": "other",
+   "shares": 18,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
   }
  ]
 }
