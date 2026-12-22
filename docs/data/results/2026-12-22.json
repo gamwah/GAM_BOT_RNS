@@ -397,6 +397,21 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9939370",
+   "time": "22 Dec 2026 01:14 PM",
+   "company": "Spirax Group plc",
+   "ticker": "SPX",
+   "headline": "Admission to Trading",
+   "url": "https://www.investegate.co.uk/announcement/rns/spirax-group-plc--spx/admission-to-trading/9939370",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "100,000 Ordinary Shares of 26 12/13 pence each fully paid have been admitted to trading on the London Stock Exchange",
+   "summary": "This is a notification of admission to trading of further securities (100,000 ordinary shares) issued under the company's employee share plans. The announcement contains no performance metrics, financial results, or comparisons to expectations. It is purely a regulatory disclosure regarding share capital changes and voting rights.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -511,6 +526,62 @@
    "shares": 8605,
    "price_per_share_gbp": null,
    "total_value_gbp": null
+  },
+  {
+   "id": "9939239",
+   "time": "22 Dec 2026 12:30 PM",
+   "company": "Anglo American",
+   "ticker": "AAL",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/anglo-american--aal/director-pdmr-shareholding/9939239",
+   "director_name": "Stuart Chambers",
+   "role": "Chair (Director/PDMR)",
+   "direction": "buy",
+   "shares": 554,
+   "price_per_share_gbp": 32.8,
+   "total_value_gbp": 18171.2
+  },
+  {
+   "id": "9939356",
+   "time": "22 Dec 2026 01:03 PM",
+   "company": "Liontrust Asset Management",
+   "ticker": "LIO",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/liontrust-asset-management--lio/director-pdmr-shareholding/9939356",
+   "director_name": "John Ions",
+   "role": "Chief Executive Officer",
+   "direction": "other",
+   "shares": 9748,
+   "price_per_share_gbp": 1.872,
+   "total_value_gbp": 18252.256
+  },
+  {
+   "id": "9939389",
+   "time": "22 Dec 2026 01:30 PM",
+   "company": "Coca-Cola Europacific Partners (DI)",
+   "ticker": "CCEP",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/coca-cola-europacific-partners-di---ccep/director-pdmr-shareholding/9939389",
+   "director_name": "Edward Walker",
+   "role": "Chief Financial Officer",
+   "direction": "other",
+   "shares": 2996970,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
+  },
+  {
+   "id": "9939441",
+   "time": "22 Dec 2026 02:00 PM",
+   "company": "Volution Group",
+   "ticker": "FAN",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/volution-group--fan/director-pdmr-shareholding/9939441",
+   "director_name": "Celia Baxter",
+   "role": "Senior Independent Non-Executive Director",
+   "direction": "buy",
+   "shares": 5104,
+   "price_per_share_gbp": 6.36556,
+   "total_value_gbp": 32511.86
   }
  ]
 }
