@@ -582,6 +582,48 @@
    "shares": 5104,
    "price_per_share_gbp": 6.36556,
    "total_value_gbp": 32511.86
+  },
+  {
+   "id": "9939523",
+   "time": "22 Dec 2026 02:49 PM",
+   "company": "Advanced Medical Solutions Group",
+   "ticker": "AMS",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/advanced-medical-solutions-group--ams/director-pdmr-shareholding/9939523",
+   "director_name": "Chris Meredith",
+   "role": "Chief Executive Officer",
+   "direction": "other",
+   "shares": 1563923,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
+  },
+  {
+   "id": "9939574",
+   "time": "22 Dec 2026 03:03 PM",
+   "company": "Record",
+   "ticker": "REC",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/record--rec/director-pdmr-shareholding/9939574",
+   "director_name": "Shaesta Wahedally",
+   "role": "HEAD OF CLIENT ONBOARDING",
+   "direction": "other",
+   "shares": 1775,
+   "price_per_share_gbp": 0.44664,
+   "total_value_gbp": 79.17846
+  },
+  {
+   "id": "9939580",
+   "time": "22 Dec 2026 03:05 PM",
+   "company": "Galliford Try",
+   "ticker": "GFRD",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/galliford-try--gfrd/director-pdmr-shareholding/9939580",
+   "director_name": "Sarah Harding",
+   "role": "Person Closely Associated with Kevin Corbett, General Counsel & Company Secretary / PDMR",
+   "direction": "sell",
+   "shares": 193669,
+   "price_per_share_gbp": 7.2087,
+   "total_value_gbp": 1396101.72
   }
  ]
 }
