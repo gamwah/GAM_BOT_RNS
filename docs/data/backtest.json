@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:49:34+00:00",
+ "generated": "2026-12-22T22:29:04+00:00",
  "benchmark": "^FTAS",
  "horizons": [
   "1d",
@@ -8,6 +8,133 @@
   "3m"
  ],
  "events": [
+  {
+   "id": "9937572",
+   "date": "2026-12-22",
+   "ticker": "TERN",
+   "company": "Tern",
+   "classification": "BELOW",
+   "key_quote": "Following the administration and sale process undertaken, shareholders should be aware that the carrying value of Tern's investments in Device Authority is likely to be subject to a very substantial, or potentially full, write-down.",
+   "url": "https://www.investegate.co.uk/announcement/rns/tern--tern/statement-regarding-device-authority/9937572",
+   "returns": {
+    "1d": -0.6111,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.615,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9937571",
+   "date": "2026-12-22",
+   "ticker": "LIKE",
+   "company": "Likewise Group",
+   "classification": "AHEAD",
+   "key_quote": "Total Group revenue for FY26 is expected to be c.£203 million, an increase of 25.9% against the corresponding period last year, with Q4 to date showing an increase of 40.3%",
+   "url": "https://www.investegate.co.uk/announcement/rns/likewise-group--like/pre-close-statement-and-trading-update/9937571",
+   "returns": {
+    "1d": -0.0741,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.078,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9937568",
+   "date": "2026-12-22",
+   "ticker": "RKT",
+   "company": "Reckitt Benckiser Group",
+   "classification": "MIXED",
+   "key_quote": "we now expect Core Reckitt full year 2026 LFL net revenue growth to be between +3.0% and +3.5%",
+   "url": "https://www.investegate.co.uk/announcement/rns/reckitt-benckiser-group--rkt/pre-close-trading-statement/9937568",
+   "returns": {
+    "1d": -0.0772,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0811,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9937564",
+   "date": "2026-12-22",
+   "ticker": "CRS",
+   "company": "Crystal Amber Fund Ltd.",
+   "classification": "BELOW",
+   "key_quote": "Recruitment and commercial revenues remain below expectations...patient recruitment remains slower than envisaged. Commercial activity outside the United States has continued to evolve, but revenues remain below earlier expectations.",
+   "url": "https://www.investegate.co.uk/announcement/rns/crystal-amber-fund-ltd---crs/final-results-for-the-year-ended-30-june-2026-/9937564",
+   "returns": {
+    "1d": -0.8336,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.8375,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9937563",
+   "date": "2026-12-22",
+   "ticker": "AVCT",
+   "company": "Avacta Group",
+   "classification": "AHEAD",
+   "key_quote": "Progress in our FOCUS-01 Phase 1 trial of AVA6103 is particularly exciting, with first clinical proof of mechanism data and faster than expected dose escalation, all consistent with the strong safety, tumor selectivity and antitumor efficacy we observed in preclinical studies.",
+   "url": "https://www.investegate.co.uk/announcement/rns/avacta-group--avct/fourth-quarter-2026-business-update-/9937563",
+   "returns": {
+    "1d": 0.0293,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": 0.0254,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
+  },
+  {
+   "id": "9937531",
+   "date": "2026-12-22",
+   "ticker": "USFP",
+   "company": "US Solar Fund (GBP)",
+   "classification": "BELOW",
+   "key_quote": "Generation by the Company's portfolio during the three-month period to 30 September 2026 was 12.8% below forecast when compared against the long-term forecasts used in prior years and 5.3% underperformance compared to the revised forecasts for 2026",
+   "url": "https://www.investegate.co.uk/announcement/rns/us-solar-fund-gbp---usfp/third-quarter-update/9937531",
+   "returns": null,
+   "excess": null
+  },
+  {
+   "id": "9937504",
+   "date": "2026-12-22",
+   "ticker": "MHPC",
+   "company": "MHP SE",
+   "classification": "BELOW",
+   "key_quote": "MHP's financial performance in 9M 2026 reflects the challenging operating environment in Ukraine, coupled with adverse market and macroeconomic factors affecting the Group's performance across its key markets.",
+   "url": "https://www.investegate.co.uk/announcement/rns/mhp-se--mhpc/financial-results-for-the-q3-and-9m/9937504",
+   "returns": null,
+   "excess": null
+  },
   {
    "id": "9936816",
    "date": "2026-12-21",
@@ -79,8 +206,18 @@
    "classification": "BELOW",
    "key_quote": "Underlying operating loss of £0.789m (FY25: £0.148m loss)...Loss before tax of £4.530m (FY25: profit of £0.216m)",
    "url": "https://www.investegate.co.uk/announcement/rns/coral-products--cru/final-results-agm-caw-proposed-board-changes/9935066",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0065,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9935064",
@@ -154,13 +291,13 @@
    "key_quote": "We are pleased with Majedie's performance this year, to which all three components of the Liquid Endowment strategy contributed positively, and which saw the NAV total return of your Company's share grow by 15.2%.",
    "url": "https://www.investegate.co.uk/announcement/rns/majedie-investments--maje/final-results/9934986",
    "returns": {
-    "1d": -0.0147,
+    "1d": -0.0117,
     "5d": null,
     "1m": null,
     "3m": null
    },
    "excess": {
-    "1d": -0.0213,
+    "1d": -0.0182,
     "5d": null,
     "1m": null,
     "3m": null
@@ -470,13 +607,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/schroder-asia-pacific-fund--sdp/results-analysis-from-kepler-trust-intelligence/9929630",
    "returns": {
     "1d": 0.0099,
-    "5d": null,
+    "5d": 0.0425,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.0193,
-    "5d": null,
+    "5d": 0.0235,
     "1m": null,
     "3m": null
    }
@@ -491,13 +628,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/the-artisanal-spirits-company--art/fy26-trading-update/9927880",
    "returns": {
     "1d": -0.25,
-    "5d": null,
+    "5d": -0.2273,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.2406,
-    "5d": null,
+    "5d": -0.2462,
     "1m": null,
     "3m": null
    }
@@ -512,13 +649,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/renishaw--rsw/trading-statement/9927877",
    "returns": {
     "1d": 0.1211,
-    "5d": null,
+    "5d": 0.1474,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.1304,
-    "5d": null,
+    "5d": 0.1284,
     "1m": null,
     "3m": null
    }
@@ -533,13 +670,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/xp-factory--xpf/interim-results/9927873",
    "returns": {
     "1d": -0.1167,
-    "5d": null,
+    "5d": -0.0667,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.1073,
-    "5d": null,
+    "5d": -0.0856,
     "1m": null,
     "3m": null
    }
@@ -554,13 +691,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/sthree--stem/fy26-full-year-trading-update/9927872",
    "returns": {
     "1d": -0.0911,
-    "5d": null,
+    "5d": -0.0176,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0817,
-    "5d": null,
+    "5d": -0.0365,
     "1m": null,
     "3m": null
    }
@@ -575,13 +712,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/porvair--prv/year-end-trading-update-and-notice-of-results/9927870",
    "returns": {
     "1d": 0.0245,
-    "5d": null,
+    "5d": 0.0735,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.0339,
-    "5d": null,
+    "5d": 0.0546,
     "1m": null,
     "3m": null
    }
@@ -596,13 +733,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/tap-global-group-plc--tap/business-and-trading-update/9927806",
    "returns": {
     "1d": -0.48,
-    "5d": null,
+    "5d": -0.28,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.4706,
-    "5d": null,
+    "5d": -0.299,
     "1m": null,
     "3m": null
    }
@@ -617,13 +754,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/zambeef-products--zam/trading-statement-/9926268",
    "returns": {
     "1d": 0.06,
-    "5d": null,
+    "5d": 0.05,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.0735,
-    "5d": null,
+    "5d": 0.0487,
     "1m": null,
     "3m": null
    }
@@ -3260,13 +3397,13 @@
    "returns": {
     "1d": -0.3939,
     "5d": -0.4242,
-    "1m": null,
+    "1m": -0.5152,
     "3m": null
    },
    "excess": {
     "1d": -0.3918,
     "5d": -0.4426,
-    "1m": null,
+    "1m": -0.5444,
     "3m": null
    }
   },
@@ -3281,13 +3418,13 @@
    "returns": {
     "1d": -0.082,
     "5d": -0.1806,
-    "1m": null,
+    "1m": -0.1012,
     "3m": null
    },
    "excess": {
     "1d": -0.0799,
     "5d": -0.199,
-    "1m": null,
+    "1m": -0.1305,
     "3m": null
    }
   },
@@ -3302,13 +3439,13 @@
    "returns": {
     "1d": -0.0386,
     "5d": -0.0323,
-    "1m": null,
+    "1m": 0.0559,
     "3m": null
    },
    "excess": {
     "1d": -0.0365,
     "5d": -0.0507,
-    "1m": null,
+    "1m": 0.0267,
     "3m": null
    }
   },
@@ -3323,13 +3460,13 @@
    "returns": {
     "1d": -0.0625,
     "5d": -0.1875,
-    "1m": null,
+    "1m": 0.1625,
     "3m": null
    },
    "excess": {
     "1d": -0.0604,
     "5d": -0.2059,
-    "1m": null,
+    "1m": 0.1332,
     "3m": null
    }
   },
@@ -3344,13 +3481,13 @@
    "returns": {
     "1d": 0.0242,
     "5d": 0.1394,
-    "1m": null,
+    "1m": 0.1273,
     "3m": null
    },
    "excess": {
     "1d": 0.0264,
     "5d": 0.121,
-    "1m": null,
+    "1m": 0.098,
     "3m": null
    }
   },
@@ -3365,13 +3502,13 @@
    "returns": {
     "1d": -0.0309,
     "5d": 0.1031,
-    "1m": null,
+    "1m": 0.0361,
     "3m": null
    },
    "excess": {
     "1d": -0.0288,
     "5d": 0.0847,
-    "1m": null,
+    "1m": 0.0068,
     "3m": null
    }
   },
@@ -3386,13 +3523,13 @@
    "returns": {
     "1d": 0.0445,
     "5d": 0.0139,
-    "1m": null,
+    "1m": 0.0063,
     "3m": null
    },
    "excess": {
     "1d": 0.0467,
     "5d": -0.0044,
-    "1m": null,
+    "1m": -0.023,
     "3m": null
    }
   },
@@ -3407,13 +3544,13 @@
    "returns": {
     "1d": 0.042,
     "5d": 0.0518,
-    "1m": null,
+    "1m": 0.087,
     "3m": null
    },
    "excess": {
     "1d": 0.0441,
     "5d": 0.0334,
-    "1m": null,
+    "1m": 0.0577,
     "3m": null
    }
   },
@@ -3428,13 +3565,13 @@
    "returns": {
     "1d": 0.0,
     "5d": -0.0455,
-    "1m": null,
+    "1m": -0.3545,
     "3m": null
    },
    "excess": {
     "1d": 0.0021,
     "5d": -0.0638,
-    "1m": null,
+    "1m": -0.3838,
     "3m": null
    }
   },
@@ -3449,13 +3586,13 @@
    "returns": {
     "1d": -0.2667,
     "5d": -0.25,
-    "1m": null,
+    "1m": -0.1167,
     "3m": null
    },
    "excess": {
     "1d": -0.2645,
     "5d": -0.2684,
-    "1m": null,
+    "1m": -0.146,
     "3m": null
    }
   },
@@ -3470,13 +3607,13 @@
    "returns": {
     "1d": -0.0395,
     "5d": -0.0542,
-    "1m": null,
+    "1m": -0.0856,
     "3m": null
    },
    "excess": {
     "1d": -0.0374,
     "5d": -0.0725,
-    "1m": null,
+    "1m": -0.1149,
     "3m": null
    }
   },
@@ -3491,13 +3628,13 @@
    "returns": {
     "1d": 0.0167,
     "5d": 0.0305,
-    "1m": null,
+    "1m": 0.0989,
     "3m": null
    },
    "excess": {
     "1d": 0.0188,
     "5d": 0.0121,
-    "1m": null,
+    "1m": 0.0696,
     "3m": null
    }
   },
@@ -3512,13 +3649,13 @@
    "returns": {
     "1d": -0.0719,
     "5d": 0.0085,
-    "1m": null,
+    "1m": -0.0167,
     "3m": null
    },
    "excess": {
     "1d": -0.0698,
     "5d": -0.0099,
-    "1m": null,
+    "1m": -0.046,
     "3m": null
    }
   },
@@ -3533,13 +3670,13 @@
    "returns": {
     "1d": 0.0658,
     "5d": 0.15,
-    "1m": null,
+    "1m": 0.3789,
     "3m": null
    },
    "excess": {
     "1d": 0.0679,
     "5d": 0.1316,
-    "1m": null,
+    "1m": 0.3497,
     "3m": null
    }
   },
@@ -3554,13 +3691,13 @@
    "returns": {
     "1d": 0.0014,
     "5d": 0.0068,
-    "1m": null,
+    "1m": 0.0449,
     "3m": null
    },
    "excess": {
     "1d": 0.0035,
     "5d": -0.0116,
-    "1m": null,
+    "1m": 0.0156,
     "3m": null
    }
   },
@@ -3575,13 +3712,13 @@
    "returns": {
     "1d": -0.028,
     "5d": -0.0313,
-    "1m": null,
+    "1m": -0.06,
     "3m": null
    },
    "excess": {
     "1d": -0.0259,
     "5d": -0.0497,
-    "1m": null,
+    "1m": -0.0893,
     "3m": null
    }
   },
@@ -3596,13 +3733,13 @@
    "returns": {
     "1d": -0.0475,
     "5d": -0.056,
-    "1m": null,
+    "1m": -0.1045,
     "3m": null
    },
    "excess": {
     "1d": -0.0454,
     "5d": -0.0743,
-    "1m": null,
+    "1m": -0.1338,
     "3m": null
    }
   },
@@ -3628,13 +3765,13 @@
    "returns": {
     "1d": 0.0119,
     "5d": 0.0382,
-    "1m": 0.0394,
+    "1m": 0.0705,
     "3m": null
    },
    "excess": {
     "1d": -0.0014,
     "5d": 0.0051,
-    "1m": 0.0004,
+    "1m": 0.0315,
     "3m": null
    }
   },
@@ -3670,13 +3807,13 @@
    "returns": {
     "1d": -0.01,
     "5d": -0.0025,
-    "1m": 0.0451,
+    "1m": 0.1541,
     "3m": null
    },
    "excess": {
     "1d": -0.0234,
     "5d": -0.0357,
-    "1m": 0.0061,
+    "1m": 0.1151,
     "3m": null
    }
   },
@@ -3691,13 +3828,13 @@
    "returns": {
     "1d": 0.0,
     "5d": 0.0,
-    "1m": null,
+    "1m": 0.0,
     "3m": null
    },
    "excess": {
     "1d": -0.0133,
     "5d": -0.0331,
-    "1m": null,
+    "1m": -0.039,
     "3m": null
    }
   },
@@ -12014,13 +12151,13 @@
     "1d": -0.0909,
     "5d": -0.0909,
     "1m": -0.2975,
-    "3m": null
+    "3m": -0.2149
    },
    "excess": {
     "1d": -0.0927,
     "5d": -0.0701,
     "1m": -0.2988,
-    "3m": null
+    "3m": -0.2265
    }
   },
   {
@@ -12035,13 +12172,13 @@
     "1d": 0.1333,
     "5d": 0.0823,
     "1m": 0.1472,
-    "3m": null
+    "3m": -0.0614
    },
    "excess": {
     "1d": 0.1315,
     "5d": 0.1031,
     "1m": 0.146,
-    "3m": null
+    "3m": -0.0731
    }
   },
   {
@@ -12056,13 +12193,13 @@
     "1d": 0.1207,
     "5d": 0.0259,
     "1m": 0.1897,
-    "3m": null
+    "3m": 0.3621
    },
    "excess": {
     "1d": 0.1189,
     "5d": 0.0467,
     "1m": 0.1884,
-    "3m": null
+    "3m": 0.3504
    }
   },
   {
@@ -12077,13 +12214,13 @@
     "1d": -0.0714,
     "5d": -0.0714,
     "1m": -0.0714,
-    "3m": null
+    "3m": -0.0857
    },
    "excess": {
     "1d": -0.0732,
     "5d": -0.0506,
     "1m": -0.0727,
-    "3m": null
+    "3m": -0.0974
    }
   },
   {
@@ -12119,13 +12256,13 @@
     "1d": 0.0,
     "5d": 0.0,
     "1m": 0.0138,
-    "3m": null
+    "3m": -0.0459
    },
    "excess": {
     "1d": -0.0018,
     "5d": 0.0208,
     "1m": 0.0125,
-    "3m": null
+    "3m": -0.0575
    }
   },
   {
@@ -12140,13 +12277,13 @@
     "1d": 0.1707,
     "5d": 0.2195,
     "1m": 0.2764,
-    "3m": null
+    "3m": 0.4146
    },
    "excess": {
     "1d": 0.169,
     "5d": 0.2403,
     "1m": 0.2751,
-    "3m": null
+    "3m": 0.403
    }
   },
   {
@@ -12172,13 +12309,13 @@
     "1d": -0.0141,
     "5d": -0.0376,
     "1m": 0.0754,
-    "3m": -0.0893
+    "3m": -0.0651
    },
    "excess": {
     "1d": -0.0111,
     "5d": -0.0304,
     "1m": 0.0744,
-    "3m": -0.094
+    "3m": -0.0698
    }
   },
   {
@@ -12193,13 +12330,13 @@
     "1d": -0.3505,
     "5d": -0.3711,
     "1m": -0.4742,
-    "3m": null
+    "3m": -0.9956
    },
    "excess": {
     "1d": -0.3475,
     "5d": -0.3639,
     "1m": -0.4752,
-    "3m": null
+    "3m": -1.0003
    }
   },
   {
@@ -12214,13 +12351,13 @@
     "1d": 0.0027,
     "5d": 0.0151,
     "1m": 0.0219,
-    "3m": 0.0604
+    "3m": 0.4256
    },
    "excess": {
     "1d": 0.0058,
     "5d": 0.0223,
     "1m": 0.0209,
-    "3m": 0.0557
+    "3m": 0.4209
    }
   },
   {
@@ -12340,13 +12477,13 @@
     "1d": 0.0108,
     "5d": 0.0108,
     "1m": 0.0836,
-    "3m": null
+    "3m": 0.1698
    },
    "excess": {
     "1d": 0.0138,
     "5d": 0.018,
     "1m": 0.0825,
-    "3m": null
+    "3m": 0.1651
    }
   },
   {
@@ -12582,13 +12719,13 @@
     "1d": -0.069,
     "5d": -0.069,
     "1m": -0.5862,
-    "3m": null
+    "3m": -0.6207
    },
    "excess": {
     "1d": -0.0659,
     "5d": -0.0617,
     "1m": -0.5872,
-    "3m": null
+    "3m": -0.6254
    }
   },
   {
@@ -16889,108 +17026,108 @@
     "hit_rate": 0.624
    },
    "1m": {
-    "n": 155,
-    "avg_return": 0.0082,
-    "avg_excess": 0.0098,
+    "n": 161,
+    "avg_return": 0.0099,
+    "avg_excess": 0.0103,
     "median_excess": -0.0053,
-    "hit_rate": 0.49
+    "hit_rate": 0.491
    },
    "3m": {
-    "n": 62,
-    "avg_return": -0.021,
-    "avg_excess": -0.0178,
-    "median_excess": -0.0184,
-    "hit_rate": 0.468
+    "n": 63,
+    "avg_return": -0.0179,
+    "avg_excess": -0.0149,
+    "median_excess": -0.0143,
+    "hit_rate": 0.476
    }
   },
   "AHEAD": {
    "1d": {
-    "n": 363,
-    "avg_return": 0.0066,
-    "avg_excess": 0.0066,
+    "n": 365,
+    "avg_return": 0.0065,
+    "avg_excess": 0.0064,
     "median_excess": 0.0046,
     "hit_rate": 0.567
    },
    "5d": {
-    "n": 349,
-    "avg_return": 0.004,
-    "avg_excess": 0.0067,
-    "median_excess": 0.004,
-    "hit_rate": 0.524
+    "n": 354,
+    "avg_return": 0.0048,
+    "avg_excess": 0.0072,
+    "median_excess": 0.0045,
+    "hit_rate": 0.528
    },
    "1m": {
-    "n": 285,
-    "avg_return": -0.0115,
-    "avg_excess": -0.0106,
+    "n": 293,
+    "avg_return": -0.0116,
+    "avg_excess": -0.0115,
     "median_excess": -0.0048,
     "hit_rate": 0.474
    },
    "3m": {
-    "n": 98,
-    "avg_return": -0.0925,
-    "avg_excess": -0.0961,
-    "median_excess": -0.0723,
-    "hit_rate": 0.296
+    "n": 102,
+    "avg_return": -0.0802,
+    "avg_excess": -0.0841,
+    "median_excess": -0.0702,
+    "hit_rate": 0.304
    }
   },
   "MIXED": {
    "1d": {
-    "n": 84,
-    "avg_return": -0.0689,
-    "avg_excess": -0.0688,
-    "median_excess": -0.0355,
-    "hit_rate": 0.298
+    "n": 85,
+    "avg_return": -0.069,
+    "avg_excess": -0.069,
+    "median_excess": -0.0375,
+    "hit_rate": 0.294
    },
    "5d": {
-    "n": 80,
-    "avg_return": -0.085,
-    "avg_excess": -0.0829,
-    "median_excess": -0.0352,
-    "hit_rate": 0.338
+    "n": 81,
+    "avg_return": -0.0848,
+    "avg_excess": -0.083,
+    "median_excess": -0.0377,
+    "hit_rate": 0.333
    },
    "1m": {
-    "n": 65,
-    "avg_return": -0.0927,
-    "avg_excess": -0.0919,
+    "n": 67,
+    "avg_return": -0.0884,
+    "avg_excess": -0.0885,
     "median_excess": -0.0655,
-    "hit_rate": 0.277
+    "hit_rate": 0.284
    },
    "3m": {
-    "n": 24,
-    "avg_return": -0.1795,
-    "avg_excess": -0.1772,
-    "median_excess": -0.1333,
-    "hit_rate": 0.25
+    "n": 25,
+    "avg_return": -0.1972,
+    "avg_excess": -0.1951,
+    "median_excess": -0.1383,
+    "hit_rate": 0.24
    }
   },
   "BELOW": {
    "1d": {
-    "n": 135,
-    "avg_return": -0.1457,
-    "avg_excess": -0.1458,
-    "median_excess": -0.0893,
-    "hit_rate": 0.185
+    "n": 138,
+    "avg_return": -0.153,
+    "avg_excess": -0.1532,
+    "median_excess": -0.0922,
+    "hit_rate": 0.181
    },
    "5d": {
-    "n": 126,
-    "avg_return": -0.1609,
-    "avg_excess": -0.1606,
-    "median_excess": -0.0975,
-    "hit_rate": 0.206
+    "n": 128,
+    "avg_return": -0.1623,
+    "avg_excess": -0.1624,
+    "median_excess": -0.0989,
+    "hit_rate": 0.203
    },
    "1m": {
-    "n": 98,
-    "avg_return": -0.1699,
-    "avg_excess": -0.1712,
+    "n": 100,
+    "avg_return": -0.1716,
+    "avg_excess": -0.1737,
     "median_excess": -0.1358,
-    "hit_rate": 0.224
+    "hit_rate": 0.22
    },
    "3m": {
-    "n": 28,
-    "avg_return": -0.2769,
-    "avg_excess": -0.2754,
-    "median_excess": -0.1966,
-    "hit_rate": 0.143
+    "n": 31,
+    "avg_return": -0.2862,
+    "avg_excess": -0.2857,
+    "median_excess": -0.1921,
+    "hit_rate": 0.129
    }
   }
  },
@@ -17028,7 +17165,6 @@
   "AIRA",
   "ALH",
   "COOK",
-  "CRU",
   "EMAN",
   "EQIP",
   "FNEWS",
@@ -17037,12 +17173,14 @@
   "HWG",
   "MARU",
   "MCJ",
+  "MHPC",
   "PBX",
   "RTWG",
   "SHPP",
   "SNOX",
   "TTA",
   "UNTU",
+  "USFP",
   "ZCC"
  ],
  "suspect": [
