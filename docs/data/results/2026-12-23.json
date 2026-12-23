@@ -391,6 +391,36 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9941808",
+   "time": "23 Dec 2026 01:21 PM",
+   "company": "Imperial Brands",
+   "ticker": "IMB",
+   "headline": "Statement re Possible Offer",
+   "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9941808",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "This is an announcement falling under Rule 2.4 of the City Code on Takeovers and Mergers and does not constitute a firm intention to make an offer under Rule 2.7 of the Code. There can be no certainty that any firm offer will be made.",
+   "summary": "This is a takeover proposal announcement from Altria Group and Japan Tobacco for Imperial Brands at £40 per share in cash plus permitted dividends. The announcement contains no comparison of Imperial Brands' operational performance, financial results, or trading performance versus expectations. It is purely a statement of offer terms in response to a possible acquisition, with no guidance or performance metrics being disclosed.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9941831",
+   "time": "23 Dec 2026 01:33 PM",
+   "company": "Crest Nicholson Holdings",
+   "ticker": "CRST",
+   "headline": "ADMISSION TO TRADING AND TOTAL VOTING RIGHTS",
+   "url": "https://www.investegate.co.uk/announcement/rns/crest-nicholson-holdings--crst/admission-to-trading-and-total-voting-rights/9941831",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "In accordance with the FCA's Disclosure Guidance and Transparency Rules (the Rules) the Company announces that as at 23 December 2026 the Company's issued share capital is 257,107,479 ordinary shares",
+   "summary": "This is a regulatory announcement regarding admission to trading of new ordinary shares on the London Stock Exchange. It is a disclosure of voting rights and share issuance under FCA rules, containing no performance metrics, financial results, or comparison to expectations. No guidance on future performance is provided.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
