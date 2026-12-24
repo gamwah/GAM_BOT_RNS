@@ -598,6 +598,20 @@
    "shares": 4208,
    "price_per_share_gbp": 38.06859,
    "total_value_gbp": 176678.34
+  },
+  {
+   "id": "9943945",
+   "time": "24 Dec 2026 12:25 PM",
+   "company": "Taylor Maritime Investments Limited NPV",
+   "ticker": "TMIP",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/taylor-maritime-investments-limited-npv--tmip/director-pdmr-shareholding/9943945",
+   "director_name": "Edward Buttery",
+   "role": "Chief Executive Officer",
+   "direction": "other",
+   "shares": 335074,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
   }
  ]
 }
