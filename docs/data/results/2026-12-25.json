@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-25",
+ "results": [
+  {
+   "id": "9944209",
+   "time": "25 Dec 2026 07:15 AM",
+   "company": "NV Bekaert SA",
+   "ticker": "0OQJ",
+   "headline": "Bekaert: Update on the Liquidity Agreement",
+   "url": "https://www.investegate.co.uk/announcement/gnw/nv-bekaert-sa--0oqj/bekaert-update-on-the-liquidity-agreement/9944209",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Update on the Liquidity Agreement",
+   "summary": "This is a routine liquidity agreement update disclosing share purchase and sale transactions executed by Kepler Cheuvreux on behalf of Bekaert during the period 17-23 December 2026. The announcement contains only transactional details and no commentary on operational performance, financial results, or expectations. No comparison to any guidance, forecasts, or expectations is made.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  }
+ ],
+ "dealings": []
+}
