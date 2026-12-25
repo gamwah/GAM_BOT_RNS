@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:12:22+00:00",
+ "generated": "2026-12-25T22:12:10+00:00",
  "benchmark": "^FTAS",
  "horizons": [
   "1d",
@@ -27,8 +27,18 @@
    "classification": "BELOW",
    "key_quote": "The Group reported a loss before tax of £160,500 compared with a profit before tax of £8,482 in the previous financial year.",
    "url": "https://www.investegate.co.uk/announcement/rns/davictus--dvt/final-results-for-the-period-ended-31-may-2026/9943422",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0028,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9942342",
@@ -513,13 +523,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/catalyst-media-group--cmx/final-results-for-the-year-ended-30-june-2026-/9932506",
    "returns": {
     "1d": -0.0556,
-    "5d": null,
+    "5d": -0.0556,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0639,
-    "5d": null,
+    "5d": -0.0867,
     "1m": null,
     "3m": null
    }
@@ -3218,13 +3228,13 @@
    "returns": {
     "1d": 0.0348,
     "5d": 0.0759,
-    "1m": null,
+    "1m": 0.2848,
     "3m": null
    },
    "excess": {
     "1d": 0.0172,
     "5d": 0.0308,
-    "1m": null,
+    "1m": 0.2362,
     "3m": null
    }
   },
@@ -11878,13 +11888,13 @@
     "1d": 0.0,
     "5d": 0.0,
     "1m": -0.0769,
-    "3m": null
+    "3m": -0.0513
    },
    "excess": {
     "1d": 0.0038,
     "5d": 0.0164,
     "1m": -0.0788,
-    "3m": null
+    "3m": -0.0738
    }
   },
   {
@@ -17205,11 +17215,11 @@
     "hit_rate": 0.626
    },
    "1m": {
-    "n": 169,
-    "avg_return": 0.0121,
-    "avg_excess": 0.0104,
-    "median_excess": -0.0053,
-    "hit_rate": 0.491
+    "n": 170,
+    "avg_return": 0.0137,
+    "avg_excess": 0.0118,
+    "median_excess": -0.0039,
+    "hit_rate": 0.494
    },
    "3m": {
     "n": 68,
@@ -17242,11 +17252,11 @@
     "hit_rate": 0.472
    },
    "3m": {
-    "n": 114,
-    "avg_return": -0.0802,
-    "avg_excess": -0.0859,
-    "median_excess": -0.0723,
-    "hit_rate": 0.316
+    "n": 115,
+    "avg_return": -0.08,
+    "avg_excess": -0.0858,
+    "median_excess": -0.0726,
+    "hit_rate": 0.313
    }
   },
   "MIXED": {
@@ -17281,18 +17291,18 @@
   },
   "BELOW": {
    "1d": {
-    "n": 142,
-    "avg_return": -0.1538,
-    "avg_excess": -0.1541,
-    "median_excess": -0.0954,
-    "hit_rate": 0.176
+    "n": 143,
+    "avg_return": -0.1527,
+    "avg_excess": -0.1531,
+    "median_excess": -0.0952,
+    "hit_rate": 0.175
    },
    "5d": {
-    "n": 132,
-    "avg_return": -0.1631,
-    "avg_excess": -0.1642,
-    "median_excess": -0.1034,
-    "hit_rate": 0.197
+    "n": 133,
+    "avg_return": -0.1623,
+    "avg_excess": -0.1637,
+    "median_excess": -0.0994,
+    "hit_rate": 0.195
    },
    "1m": {
     "n": 106,
@@ -17344,7 +17354,6 @@
   "AIRA",
   "ALH",
   "COOK",
-  "DVT",
   "EMAN",
   "EQIP",
   "FNEWS",
