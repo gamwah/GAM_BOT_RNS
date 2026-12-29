@@ -194,6 +194,36 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9946694",
+   "time": "29 Dec 2026 11:00 AM",
+   "company": "HSBC BANK PLC",
+   "ticker": "48CF",
+   "headline": "Admission to Trading",
+   "url": "https://www.investegate.co.uk/announcement/rns/hsbc-bank-plc--48cf/admission-to-trading/9946694",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "HSBC Bank plc notifies the market that the Notes have been listed on the Official List of the FCA and admitted to trading on the Main Market of the London Stock Exchange plc",
+   "summary": "This is a regulatory announcement regarding the issuance and admission to trading of structured notes under HSBC Bank plc's Notes and Warrants Programme. The announcement contains no performance metrics, financial results, or comparisons to expectations. It is purely a notification of the listing and trading admission of various GBP-denominated notes on the London Stock Exchange.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9946861",
+   "time": "29 Dec 2026 11:35 AM",
+   "company": "Agronomics Limited",
+   "ticker": "ANIC",
+   "headline": "Final Results",
+   "url": "https://www.investegate.co.uk/announcement/rns/agronomics-limited--anic/final-results/9946861",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "2026 was a challenging year for the clean food sector, with constrained capital, regulatory delays, and higher production costs. Nevertheless, growing interest in precision fermentation and gene editing, alongside several regulatory and commercial milestones across the industry, demonstrates the sector's continued progress and potential.",
+   "summary": "Agronomics Limited reported final results for the year ended 30 June 2026 with NAV per share declining 7.7% to 11.39 pence. The company reported net operating losses of £11.7 million (improved from £32.7 million prior year) and net investment losses of £15.1 million (improved from £25.1 million prior year). Portfolio performance was described as mixed with challenging funding and regulatory conditions impacting valuations of several significant holdings. While some portfolio companies achieved regulatory and commercial milestones (e.g., Solar Foods EFSA approval, Clean Food Group commercial launches), the company took write-downs on several positions including Blue Nalu (£11.3m), California Cultured (£3.3m), and full write-offs of Umami and CellX. The results contain no explicit comparison to analyst expectations, board expectations, or guidance targets. The company's commentary reflects a challenging sector environment rather than performance versus prior expectations.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -266,6 +296,62 @@
    "shares": 141877,
    "price_per_share_gbp": null,
    "total_value_gbp": 0
+  },
+  {
+   "id": "9946446",
+   "time": "29 Dec 2026 09:23 AM",
+   "company": "FirstGroup",
+   "ticker": "FGP",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/prn/firstgroup--fgp/director-pdmr-shareholding/9946446",
+   "director_name": "Graham Sutherland",
+   "role": "Chief Executive Officer",
+   "direction": "sell",
+   "shares": 131338,
+   "price_per_share_gbp": 2.311,
+   "total_value_gbp": 303461.82
+  },
+  {
+   "id": "9946634",
+   "time": "29 Dec 2026 10:30 AM",
+   "company": "RWS Holdings",
+   "ticker": "RWS",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/rws-holdings--rws/director-pdmr-shareholding/9946634",
+   "director_name": "Patrick De Smedt",
+   "role": "Chair",
+   "direction": "buy",
+   "shares": 31167,
+   "price_per_share_gbp": 1.297,
+   "total_value_gbp": 40410.549
+  },
+  {
+   "id": "9946678",
+   "time": "29 Dec 2026 10:45 AM",
+   "company": "Watches of Switzerland Group",
+   "ticker": "WOSG",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/watches-of-switzerland-group--wosg/director-pdmr-shareholding/9946678",
+   "director_name": "Anders Romberg",
+   "role": "Chief Financial Officer",
+   "direction": "other",
+   "shares": 317480,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
+  },
+  {
+   "id": "9946695",
+   "time": "29 Dec 2026 11:01 AM",
+   "company": "Schroder Japan Growth Fund",
+   "ticker": "SJG",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/schroder-japan-growth-fund--sjg/director-pdmr-shareholding/9946695",
+   "director_name": "Mr James Moseley",
+   "role": "Director",
+   "direction": "buy",
+   "shares": 8300,
+   "price_per_share_gbp": 3.58216,
+   "total_value_gbp": 29731.93
   }
  ]
 }
