@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:12:10+00:00",
+ "generated": "2026-12-29T01:16:27+00:00",
  "benchmark": "^FTAS",
  "horizons": [
   "1d",
@@ -259,13 +259,13 @@
    "key_quote": "Recruitment and commercial revenues remain below expectations...patient recruitment remains slower than envisaged. Commercial activity outside the United States has continued to evolve, but revenues remain below earlier expectations.",
    "url": "https://www.investegate.co.uk/announcement/rns/crystal-amber-fund-ltd---crs/final-results-for-the-year-ended-30-june-2026-/9937564",
    "returns": {
-    "1d": -0.8336,
+    "1d": 0.0,
     "5d": null,
     "1m": null,
     "3m": null
    },
    "excess": {
-    "1d": -0.8375,
+    "1d": -0.0039,
     "5d": null,
     "1m": null,
     "3m": null
@@ -480,13 +480,13 @@
    "key_quote": "We are pleased with Majedie's performance this year, to which all three components of the Liquid Endowment strategy contributed positively, and which saw the NAV total return of your Company's share grow by 15.2%.",
    "url": "https://www.investegate.co.uk/announcement/rns/majedie-investments--maje/final-results/9934986",
    "returns": {
-    "1d": -0.0117,
+    "1d": -0.0147,
     "5d": null,
     "1m": null,
     "3m": null
    },
    "excess": {
-    "1d": -0.0182,
+    "1d": -0.0213,
     "5d": null,
     "1m": null,
     "3m": null
@@ -3954,13 +3954,13 @@
    "returns": {
     "1d": 0.0119,
     "5d": 0.0382,
-    "1m": 0.0705,
+    "1m": 0.0394,
     "3m": null
    },
    "excess": {
     "1d": -0.0014,
     "5d": 0.0051,
-    "1m": 0.0315,
+    "1m": 0.0004,
     "3m": null
    }
   },
@@ -3996,13 +3996,13 @@
    "returns": {
     "1d": -0.01,
     "5d": -0.0025,
-    "1m": 0.1596,
+    "1m": 0.0451,
     "3m": null
    },
    "excess": {
     "1d": -0.0234,
     "5d": -0.0357,
-    "1m": 0.1207,
+    "1m": 0.0061,
     "3m": null
    }
   },
@@ -12498,13 +12498,13 @@
     "1d": -0.0141,
     "5d": -0.0376,
     "1m": 0.0754,
-    "3m": -0.0651
+    "3m": -0.0893
    },
    "excess": {
     "1d": -0.0111,
     "5d": -0.0304,
     "1m": 0.0744,
-    "3m": -0.0698
+    "3m": -0.094
    }
   },
   {
@@ -12540,13 +12540,13 @@
     "1d": 0.0027,
     "5d": 0.0151,
     "1m": 0.0219,
-    "3m": 0.4256
+    "3m": 0.0604
    },
    "excess": {
     "1d": 0.0058,
     "5d": 0.0223,
     "1m": 0.0209,
-    "3m": 0.4209
+    "3m": 0.0557
    }
   },
   {
@@ -12666,13 +12666,13 @@
     "1d": 0.0108,
     "5d": 0.0108,
     "1m": 0.0836,
-    "3m": 0.1698
+    "3m": -0.9883
    },
    "excess": {
     "1d": 0.0138,
     "5d": 0.018,
     "1m": 0.0825,
-    "3m": 0.1651
+    "3m": -0.993
    }
   },
   {
@@ -15352,18 +15352,8 @@
    "classification": "STRONGLY_AHEAD",
    "key_quote": "Reflecting this strong progress, the Group is upgrading total home completion guidance for 2026 to more than 2,900 units (from 2,750). This supports upgraded full-year EPS guidance of at least 21 cent (previously up to 21 cent).",
    "url": "https://www.investegate.co.uk/announcement/rns/glenveagh-properties-cdi---glv/interim-results-2026/9764268",
-   "returns": {
-    "1d": -0.0837,
-    "5d": -0.0677,
-    "1m": -0.0677,
-    "3m": null
-   },
-   "excess": {
-    "1d": -0.0776,
-    "5d": -0.069,
-    "1m": -0.0481,
-    "3m": null
-   }
+   "returns": null,
+   "excess": null
   },
   {
    "id": "9764266",
@@ -17201,32 +17191,32 @@
  "summary": {
   "STRONGLY_AHEAD": {
    "1d": {
-    "n": 188,
-    "avg_return": 0.0324,
-    "avg_excess": 0.0323,
-    "median_excess": 0.0206,
-    "hit_rate": 0.707
+    "n": 187,
+    "avg_return": 0.033,
+    "avg_excess": 0.0329,
+    "median_excess": 0.0207,
+    "hit_rate": 0.711
    },
    "5d": {
-    "n": 187,
-    "avg_return": 0.0291,
-    "avg_excess": 0.0291,
-    "median_excess": 0.026,
-    "hit_rate": 0.626
+    "n": 186,
+    "avg_return": 0.0296,
+    "avg_excess": 0.0297,
+    "median_excess": 0.0267,
+    "hit_rate": 0.629
    },
    "1m": {
-    "n": 170,
-    "avg_return": 0.0137,
-    "avg_excess": 0.0118,
-    "median_excess": -0.0039,
-    "hit_rate": 0.494
+    "n": 169,
+    "avg_return": 0.0142,
+    "avg_excess": 0.0121,
+    "median_excess": -0.0025,
+    "hit_rate": 0.497
    },
    "3m": {
     "n": 68,
-    "avg_return": -0.0319,
-    "avg_excess": -0.0307,
-    "median_excess": -0.0324,
-    "hit_rate": 0.456
+    "avg_return": -0.049,
+    "avg_excess": -0.0477,
+    "median_excess": -0.0432,
+    "hit_rate": 0.441
    }
   },
   "AHEAD": {
@@ -17246,15 +17236,15 @@
    },
    "1m": {
     "n": 301,
-    "avg_return": -0.0093,
-    "avg_excess": -0.0104,
+    "avg_return": -0.0098,
+    "avg_excess": -0.0109,
     "median_excess": -0.0057,
     "hit_rate": 0.472
    },
    "3m": {
     "n": 115,
-    "avg_return": -0.08,
-    "avg_excess": -0.0858,
+    "avg_return": -0.0831,
+    "avg_excess": -0.089,
     "median_excess": -0.0726,
     "hit_rate": 0.313
    }
@@ -17292,9 +17282,9 @@
   "BELOW": {
    "1d": {
     "n": 143,
-    "avg_return": -0.1527,
-    "avg_excess": -0.1531,
-    "median_excess": -0.0952,
+    "avg_return": -0.1468,
+    "avg_excess": -0.1472,
+    "median_excess": -0.0893,
     "hit_rate": 0.175
    },
    "5d": {
@@ -17313,8 +17303,8 @@
    },
    "3m": {
     "n": 35,
-    "avg_return": -0.2931,
-    "avg_excess": -0.2947,
+    "avg_return": -0.2938,
+    "avg_excess": -0.2954,
     "median_excess": -0.2011,
     "hit_rate": 0.114
    }
@@ -17357,6 +17347,7 @@
   "EMAN",
   "EQIP",
   "FNEWS",
+  "GLV",
   "HEY1",
   "HLPD",
   "HWG",
