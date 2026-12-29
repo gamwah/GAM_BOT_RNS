@@ -224,6 +224,21 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9947120",
+   "time": "29 Dec 2026 02:30 PM",
+   "company": "Marula Mining PLC",
+   "ticker": "MARU",
+   "headline": "Update on Manganese Ore Sales",
+   "url": "https://www.investegate.co.uk/announcement/rns/marula-mining-plc--maru/update-on-manganese-ore-sales-/9947120",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "This contract sets out a direct sale of our Kenyan high-grade manganese product to China. Our focus is now on co-ordinating loading of the material at the Kilifi Manganese Processing Operations and its shipment from Mombasa to Tianjin Xingang to meet the January shipment deadline.",
+   "summary": "Marula Mining has completed negotiations and signed a formal sales contract for initial shipment of high-grade manganese product from its Kilifi operations in Kenya to a Chinese buyer, with shipment scheduled for on or before 20 January 2027. The announcement provides operational and contractual details but contains no comparison to market expectations, guidance, or forecasts. This is a transaction announcement with no performance metrics measured against expectations.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -352,6 +367,20 @@
    "shares": 8300,
    "price_per_share_gbp": 3.58216,
    "total_value_gbp": 29731.93
+  },
+  {
+   "id": "9947023",
+   "time": "29 Dec 2026 01:00 PM",
+   "company": "Burford Capital NPV (DI)",
+   "ticker": "BUR",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/burford-capital-npv-di---bur/director-pdmr-shareholding/9947023",
+   "director_name": "Jordan Licht",
+   "role": "Chief Financial Officer and Chief Administrative Officer",
+   "direction": "other",
+   "shares": 1597445,
+   "price_per_share_gbp": null,
+   "total_value_gbp": null
   }
  ]
 }
