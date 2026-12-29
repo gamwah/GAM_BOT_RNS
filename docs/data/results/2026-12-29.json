@@ -239,6 +239,21 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9947193",
+   "time": "29 Dec 2026 03:41 PM",
+   "company": "SANTANDER UK PLC",
+   "ticker": "SANB",
+   "headline": "Admission to Trading",
+   "url": "https://www.investegate.co.uk/announcement/rns/santander-uk-plc--sanb/admission-to-trading/9947193",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Notification of Admission to Trading of Transferable Securities",
+   "summary": "This is a regulatory notification of the admission to trading of three series of structured notes (preference share-linked autocallable notes due 2032) on the London Stock Exchange. The announcement contains no performance metrics, financial results, or comparison to any expectations. It is purely a notification of securities issuance and admission to trading.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -381,6 +396,20 @@
    "shares": 1597445,
    "price_per_share_gbp": null,
    "total_value_gbp": null
+  },
+  {
+   "id": "9947201",
+   "time": "29 Dec 2026 03:47 PM",
+   "company": "LendInvest",
+   "ticker": "LINV",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/lendinvest--linv/director-pdmr-shareholding/9947201",
+   "director_name": "Stephan Wilcke",
+   "role": "Independent Non-Executive Chair of the Board",
+   "direction": "buy",
+   "shares": 150000,
+   "price_per_share_gbp": 0.2693,
+   "total_value_gbp": 40395
   }
  ]
 }
