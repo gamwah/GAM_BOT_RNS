@@ -329,6 +329,34 @@
    "shares": 15,
    "price_per_share_gbp": 10.4,
    "total_value_gbp": 156.0
+  },
+  {
+   "id": "9949202",
+   "time": "30 Dec 2026 02:57 PM",
+   "company": "Frasers Group",
+   "ticker": "FRAS",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/frasers-group--fras/director-pdmr-shareholding/9949202",
+   "director_name": "Michael Murray",
+   "role": "Chief Executive Officer",
+   "direction": "other",
+   "shares": 225000,
+   "price_per_share_gbp": 9.85,
+   "total_value_gbp": 2216250
+  },
+  {
+   "id": "9949230",
+   "time": "30 Dec 2026 03:15 PM",
+   "company": "St James's Place",
+   "ticker": "STJ",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/st-james-s-place--stj/director-pdmr-shareholding/9949230",
+   "director_name": "James Rainbow",
+   "role": "PDMR/Chief Executive Officer of St. James's Place Wealth Management Plc",
+   "direction": "sell",
+   "shares": 25968,
+   "price_per_share_gbp": 11.07,
+   "total_value_gbp": 287379.34
   }
  ]
 }
