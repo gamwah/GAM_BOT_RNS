@@ -195,6 +195,54 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9948921",
+   "time": "30 Dec 2026 12:30 PM",
+   "company": "Jubilee Metals Group",
+   "ticker": "JLP",
+   "headline": "Audited Results and Notice of AGM",
+   "url": "https://www.investegate.co.uk/announcement/rns/jubilee-metals-group--jlp/audited-results-and-notice-of-agm-/9948921",
+   "classification": "MIXED",
+   "confidence": "medium",
+   "key_quote": "FY2026 was a defining year for Jubilee, marked by the successful completion of the Disposal of the Group's South African chrome and PGM operations and a sharper strategic focus on building an integrated copper business in Zambia.",
+   "summary": "Mixed performance: Revenue from continuing operations increased significantly by 57.9% to US$24.0m, and average copper prices received increased 52.3%, both ahead metrics. However, EBITDA loss from continuing operations worsened to US$11.7m (loss increased 19.4%), and attributable loss increased significantly to US$115.3m due to US$101.2m impairment provision. The company notes reported results do not capture longer-term growth potential and must be considered in context of strategic repositioning. No explicit guidance comparison or upgrade/downgrade stated.",
+   "metrics_ahead": [
+    "Revenue from continuing operations up 57.9% to US$24.0m",
+    "Average copper prices received up 52.3% to US$11,304/t"
+   ],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9948927",
+   "time": "30 Dec 2026 12:36 PM",
+   "company": "Ascent Resources",
+   "ticker": "AST",
+   "headline": "Financial and Corporate Update",
+   "url": "https://www.investegate.co.uk/announcement/rns/ascent-resources--ast/financial-and-corporate-update-/9948927",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "The Company's current cash resources remain constrained and whilst the Company is reliant on the forbearance of its creditors, the Board is confident of maintaining the stability of the Company's financial position through careful management of creditors and working capital flows",
+   "summary": "Ascent Resources issued a financial and corporate update with no comparison to market, analyst or board expectations. The announcement focuses on creditor negotiations, outstanding convertible loan repayment discussions, and legal fee disputes. No financial results, forward guidance, or performance metrics relative to expectations are provided.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9948951",
+   "time": "30 Dec 2026 12:54 PM",
+   "company": "Fuel Ventures Vct",
+   "ticker": "FVV",
+   "headline": "Admission of Further Securities to Trading",
+   "url": "https://www.investegate.co.uk/announcement/rns/fuel-ventures-vct--fvv/admission-of-further-securities-to-trading/9948951",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Notification of Admission of Further Securities to Trading",
+   "summary": "This is a regulatory announcement notifying the admission of further ordinary shares to trading on the London Stock Exchange. The company allotted 328,128 new Ordinary Shares under its Offer for Subscription, bringing the total number of shares in issue to 13,881,639. The announcement contains no financial performance data, operational updates, or comparisons to expectations. It is purely a procedural notification regarding share admission and capital structure.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -239,6 +287,48 @@
    "shares": 1500000,
    "price_per_share_gbp": 0.96,
    "total_value_gbp": 1440000.0
+  },
+  {
+   "id": "9949022",
+   "time": "30 Dec 2026 01:46 PM",
+   "company": "Marks & Spencer Group",
+   "ticker": "MKS",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/marks-spencer-group--mks/director-pdmr-shareholding/9949022",
+   "director_name": "S Berendji",
+   "role": "PDMR (Operations Director)",
+   "direction": "other",
+   "shares": 36,
+   "price_per_share_gbp": 4.207,
+   "total_value_gbp": 151.452
+  },
+  {
+   "id": "9949052",
+   "time": "30 Dec 2026 02:00 PM",
+   "company": "NATWEST GROUP",
+   "ticker": "NWG",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/natwest-group--nwg/director-pdmr-shareholding/9949052",
+   "director_name": "James Holian",
+   "role": "Chief Customer & Operations Officer",
+   "direction": "buy",
+   "shares": 25,
+   "price_per_share_gbp": 6.0333,
+   "total_value_gbp": 150.8325
+  },
+  {
+   "id": "9949156",
+   "time": "30 Dec 2026 02:11 PM",
+   "company": "Wetherspoon (J.D.)",
+   "ticker": "JDW",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/wetherspoon-j-d---jdw/director-pdmr-shareholding/9949156",
+   "director_name": "Paul Brimmer",
+   "role": "Purchasing Director",
+   "direction": "buy",
+   "shares": 15,
+   "price_per_share_gbp": 10.4,
+   "total_value_gbp": 156.0
   }
  ]
 }
