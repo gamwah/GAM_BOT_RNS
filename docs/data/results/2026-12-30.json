@@ -165,6 +165,36 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9948647",
+   "time": "30 Dec 2026 10:55 AM",
+   "company": "Ocado Group",
+   "ticker": "OCDO",
+   "headline": "Admission to Trading",
+   "url": "https://www.investegate.co.uk/announcement/rns/ocado-group--ocdo/admission-to-trading/9948647",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Admission to Trading on a Regulated Market - notification of shares admitted to trading pursuant to allotment under employee share plans",
+   "summary": "This is a regulatory notification of the admission to trading of 809,760 ordinary shares on the London Stock Exchange issued under Ocado's employee incentive schemes (Share Incentive Plan, Restricted Share Plan, and Annual Incentive Plan) during the period 12 November 2026 to 29 December 2026. No operational performance metrics, financial results, or guidance comparisons are provided in this announcement.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9948834",
+   "time": "30 Dec 2026 12:00 PM",
+   "company": "Coca-Cola HBC AG (CDI)",
+   "ticker": "CCH",
+   "headline": "Notice of results of tender offer",
+   "url": "https://www.investegate.co.uk/announcement/rns/coca-cola-hbc-ag-cdi---cch/notice-of-results-of-tender-offer/9948834",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Notice of results of tender offer and results of meeting",
+   "summary": "This announcement relates to the results of a tender offer and consent solicitation for outstanding notes issued by Coca-Cola HBC Finance B.V., guaranteed by Coca-Cola HBC AG. The document reports on the successful completion of a noteholder meeting held on 30 December 2026, where the Extraordinary Resolution was passed with the requisite voting majority. The tender offer accepted for purchase €682,386,000 of the €1,776,600,000 principal amount outstanding across three series of notes. This is a corporate financing/debt management announcement with no reference to operational performance, financial results, or expectations versus actual outcomes.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -181,6 +211,34 @@
    "shares": 243000,
    "price_per_share_gbp": 9.92,
    "total_value_gbp": 2410560.0
+  },
+  {
+   "id": "9948601",
+   "time": "30 Dec 2026 10:24 AM",
+   "company": "Lancashire Holdings Limited",
+   "ticker": "LRE",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/prn/lancashire-holdings-limited--lre/director-pdmr-shareholding/9948601",
+   "director_name": "Bryan Joseph",
+   "role": "Non-Executive Director",
+   "direction": "buy",
+   "shares": 1200,
+   "price_per_share_gbp": 6.8325,
+   "total_value_gbp": 8199.0
+  },
+  {
+   "id": "9948882",
+   "time": "30 Dec 2026 12:14 PM",
+   "company": "Springfield Properties",
+   "ticker": "SPR",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/springfield-properties--spr/director-pdmr-shareholding/9948882",
+   "director_name": "Sandy Adam",
+   "role": "Chairman",
+   "direction": "sell",
+   "shares": 1500000,
+   "price_per_share_gbp": 0.96,
+   "total_value_gbp": 1440000.0
   }
  ]
 }
