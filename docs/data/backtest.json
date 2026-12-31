@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:58:00+00:00",
+ "generated": "2026-12-31T22:51:51+00:00",
  "benchmark": "^FTAS",
  "horizons": [
   "1d",
@@ -8,6 +8,17 @@
   "3m"
  ],
  "events": [
+  {
+   "id": "9951526",
+   "date": "2026-12-31",
+   "ticker": "PDL",
+   "company": "Petra Diamonds Ltd.(DI)",
+   "classification": "BELOW",
+   "key_quote": "will not be in a position to make the scheduled interest payment of approximately US$12 million",
+   "url": "https://www.investegate.co.uk/announcement/prn/petra-diamonds-ltd-di---pdl/december-2026-coupon-payment-update/9951526",
+   "returns": null,
+   "excess": null
+  },
   {
    "id": "9948921",
    "date": "2026-12-30",
@@ -197,13 +208,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/atome-energy--atom/villeta-update/9939980",
    "returns": {
     "1d": -0.2308,
-    "5d": null,
+    "5d": -0.2308,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.24,
-    "5d": null,
+    "5d": -0.2447,
     "1m": null,
     "3m": null
    }
@@ -260,13 +271,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/plexus-holdings--pos/final-results/9939959",
    "returns": {
     "1d": -0.3404,
-    "5d": null,
+    "5d": -0.4043,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.3496,
-    "5d": null,
+    "5d": -0.4182,
     "1m": null,
     "3m": null
    }
@@ -281,13 +292,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/gresham-house-energy-storage-fund--grid/statement-on-desnz-gate-2-phase-2-letter/9939954",
    "returns": {
     "1d": -0.0142,
-    "5d": null,
+    "5d": -0.0332,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0234,
-    "5d": null,
+    "5d": -0.0471,
     "1m": null,
     "3m": null
    }
@@ -302,13 +313,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/sancus-lending-group-limited-npv--lend/trading-and-liquidity-facility-update/9939949",
    "returns": {
     "1d": 0.0,
-    "5d": null,
+    "5d": 0.0,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0092,
-    "5d": null,
+    "5d": -0.014,
     "1m": null,
     "3m": null
    }
@@ -439,13 +450,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/mhp-se--mhpc/financial-results-for-the-q3-and-9m/9937504",
    "returns": {
     "1d": -0.0081,
-    "5d": null,
+    "5d": -0.0101,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.012,
-    "5d": null,
+    "5d": -0.0271,
     "1m": null,
     "3m": null
    }
@@ -2681,13 +2692,13 @@
    "returns": {
     "1d": -0.0095,
     "5d": -0.0272,
-    "1m": null,
+    "1m": 0.0061,
     "3m": null
    },
    "excess": {
     "1d": -0.0173,
     "5d": -0.0518,
-    "1m": null,
+    "1m": -0.0187,
     "3m": null
    }
   },
@@ -2702,13 +2713,13 @@
    "returns": {
     "1d": 0.0515,
     "5d": 0.079,
-    "1m": null,
+    "1m": 0.0664,
     "3m": null
    },
    "excess": {
     "1d": 0.0437,
     "5d": 0.0543,
-    "1m": null,
+    "1m": 0.0416,
     "3m": null
    }
   },
@@ -2723,13 +2734,13 @@
    "returns": {
     "1d": 0.0338,
     "5d": 0.0698,
-    "1m": null,
+    "1m": 0.074,
     "3m": null
    },
    "excess": {
     "1d": 0.026,
     "5d": 0.0451,
-    "1m": null,
+    "1m": 0.0491,
     "3m": null
    }
   },
@@ -2744,13 +2755,13 @@
    "returns": {
     "1d": 0.0241,
     "5d": 0.0415,
-    "1m": null,
+    "1m": 0.0047,
     "3m": null
    },
    "excess": {
     "1d": 0.0163,
     "5d": 0.0169,
-    "1m": null,
+    "1m": -0.0202,
     "3m": null
    }
   },
@@ -2765,13 +2776,13 @@
    "returns": {
     "1d": -0.3736,
     "5d": -0.3736,
-    "1m": null,
+    "1m": -0.3242,
     "3m": null
    },
    "excess": {
     "1d": -0.3814,
     "5d": -0.3983,
-    "1m": null,
+    "1m": -0.349,
     "3m": null
    }
   },
@@ -2786,13 +2797,13 @@
    "returns": {
     "1d": -0.0299,
     "5d": 0.006,
-    "1m": null,
+    "1m": 0.012,
     "3m": null
    },
    "excess": {
     "1d": -0.0377,
     "5d": -0.0187,
-    "1m": null,
+    "1m": -0.0129,
     "3m": null
    }
   },
@@ -2807,13 +2818,13 @@
    "returns": {
     "1d": 0.006,
     "5d": 0.0149,
-    "1m": null,
+    "1m": -0.0088,
     "3m": null
    },
    "excess": {
     "1d": -0.0019,
     "5d": -0.0098,
-    "1m": null,
+    "1m": -0.0336,
     "3m": null
    }
   },
@@ -2899,18 +2910,8 @@
    "classification": "AHEAD",
    "key_quote": "10M 2026 cash collections increased 42% year-on-year to US$358.1 million; 10M 2026 Revenue increased 33% year-on-year to US$269.8 million; production averaging approximately 5.0 Kbopd over the last four months, and a 37% year-on-year increase in average gross daily production",
    "url": "https://www.investegate.co.uk/announcement/rns/savannah-energy--save/operational-and-financial-update/9898538",
-   "returns": {
-    "1d": 0.0,
-    "5d": 0.0,
-    "1m": null,
-    "3m": null
-   },
-   "excess": {
-    "1d": 0.0012,
-    "5d": -0.0237,
-    "1m": null,
-    "3m": null
-   }
+   "returns": null,
+   "excess": null
   },
   {
    "id": "9898536",
@@ -10995,13 +10996,13 @@
     "1d": 0.0,
     "5d": -0.3276,
     "1m": -0.4862,
-    "3m": null
+    "3m": -0.7414
    },
    "excess": {
     "1d": -0.0031,
     "5d": -0.3277,
     "1m": -0.513,
-    "3m": null
+    "3m": -0.789
    }
   },
   {
@@ -11016,13 +11017,13 @@
     "1d": 0.0295,
     "5d": 0.0429,
     "1m": -0.0473,
-    "3m": null
+    "3m": -0.0502
    },
    "excess": {
     "1d": 0.0264,
     "5d": 0.0428,
     "1m": -0.0741,
-    "3m": null
+    "3m": -0.0978
    }
   },
   {
@@ -11037,13 +11038,13 @@
     "1d": 0.0191,
     "5d": -0.0144,
     "1m": -0.0287,
-    "3m": null
+    "3m": 0.0121
    },
    "excess": {
     "1d": 0.0161,
     "5d": -0.0145,
     "1m": -0.0555,
-    "3m": null
+    "3m": -0.0354
    }
   },
   {
@@ -11058,13 +11059,13 @@
     "1d": -0.094,
     "5d": -0.1066,
     "1m": -0.0878,
-    "3m": null
+    "3m": 0.0063
    },
    "excess": {
     "1d": -0.0971,
     "5d": -0.1067,
     "1m": -0.1146,
-    "3m": null
+    "3m": -0.0413
    }
   },
   {
@@ -11079,13 +11080,13 @@
     "1d": -0.226,
     "5d": -0.2471,
     "1m": -0.2666,
-    "3m": null
+    "3m": -0.2416
    },
    "excess": {
     "1d": -0.229,
     "5d": -0.2472,
     "1m": -0.2934,
-    "3m": null
+    "3m": -0.2892
    }
   },
   {
@@ -11201,18 +11202,8 @@
    "classification": "AHEAD",
    "key_quote": "I am pleased with the continued progress we have made during 2026...Stubb Creek production expansion programme continues to deliver strongly, with average gross daily production increasing by 33% year-on-year to 3.9 Kbopd for the first eight months of 2026",
    "url": "https://www.investegate.co.uk/announcement/rns/savannah-energy--save/operational-and-financial-update/9799824",
-   "returns": {
-    "1d": 0.0,
-    "5d": 0.0,
-    "1m": 0.0,
-    "3m": 0.0
-   },
-   "excess": {
-    "1d": 0.0018,
-    "5d": 0.0086,
-    "1m": -0.006,
-    "3m": -0.0277
-   }
+   "returns": null,
+   "excess": null
   },
   {
    "id": "9799554",
@@ -17331,11 +17322,11 @@
     "hit_rate": 0.631
    },
    "1m": {
-    "n": 170,
+    "n": 171,
     "avg_return": 0.0143,
-    "avg_excess": 0.0121,
-    "median_excess": -0.001,
-    "hit_rate": 0.5
+    "avg_excess": 0.0119,
+    "median_excess": -0.0025,
+    "hit_rate": 0.497
    },
    "3m": {
     "n": 74,
@@ -17347,32 +17338,32 @@
   },
   "AHEAD": {
    "1d": {
-    "n": 370,
-    "avg_return": 0.0071,
+    "n": 368,
+    "avg_return": 0.0072,
     "avg_excess": 0.007,
-    "median_excess": 0.0052,
-    "hit_rate": 0.57
+    "median_excess": 0.0057,
+    "hit_rate": 0.568
    },
    "5d": {
-    "n": 365,
-    "avg_return": 0.0045,
-    "avg_excess": 0.0059,
+    "n": 363,
+    "avg_return": 0.0046,
+    "avg_excess": 0.006,
     "median_excess": 0.004,
     "hit_rate": 0.523
    },
    "1m": {
-    "n": 309,
-    "avg_return": -0.0117,
-    "avg_excess": -0.0136,
-    "median_excess": -0.006,
-    "hit_rate": 0.469
+    "n": 312,
+    "avg_return": -0.0112,
+    "avg_excess": -0.0133,
+    "median_excess": -0.0059,
+    "hit_rate": 0.471
    },
    "3m": {
-    "n": 134,
-    "avg_return": -0.0749,
-    "avg_excess": -0.0838,
-    "median_excess": -0.066,
-    "hit_rate": 0.328
+    "n": 135,
+    "avg_return": -0.0746,
+    "avg_excess": -0.084,
+    "median_excess": -0.0663,
+    "hit_rate": 0.326
    }
   },
   "MIXED": {
@@ -17384,25 +17375,25 @@
     "hit_rate": 0.284
    },
    "5d": {
-    "n": 85,
-    "avg_return": -0.0927,
-    "avg_excess": -0.0922,
+    "n": 87,
+    "avg_return": -0.091,
+    "avg_excess": -0.0907,
     "median_excess": -0.0381,
-    "hit_rate": 0.318
+    "hit_rate": 0.31
    },
    "1m": {
-    "n": 70,
-    "avg_return": -0.0854,
-    "avg_excess": -0.0869,
-    "median_excess": -0.0643,
-    "hit_rate": 0.271
+    "n": 71,
+    "avg_return": -0.0841,
+    "avg_excess": -0.0859,
+    "median_excess": -0.0631,
+    "hit_rate": 0.268
    },
    "3m": {
-    "n": 35,
-    "avg_return": -0.2045,
-    "avg_excess": -0.21,
-    "median_excess": -0.1816,
-    "hit_rate": 0.229
+    "n": 36,
+    "avg_return": -0.1987,
+    "avg_excess": -0.2053,
+    "median_excess": -0.1698,
+    "hit_rate": 0.222
    }
   },
   "BELOW": {
@@ -17414,25 +17405,25 @@
     "hit_rate": 0.172
    },
    "5d": {
-    "n": 138,
-    "avg_return": -0.1611,
-    "avg_excess": -0.1632,
-    "median_excess": -0.0975,
-    "hit_rate": 0.196
+    "n": 141,
+    "avg_return": -0.1623,
+    "avg_excess": -0.1646,
+    "median_excess": -0.0984,
+    "hit_rate": 0.191
    },
    "1m": {
-    "n": 110,
-    "avg_return": -0.1737,
-    "avg_excess": -0.179,
-    "median_excess": -0.1484,
-    "hit_rate": 0.209
+    "n": 111,
+    "avg_return": -0.1751,
+    "avg_excess": -0.1805,
+    "median_excess": -0.1496,
+    "hit_rate": 0.207
    },
    "3m": {
-    "n": 42,
-    "avg_return": -0.3004,
-    "avg_excess": -0.3064,
-    "median_excess": -0.2291,
-    "hit_rate": 0.119
+    "n": 44,
+    "avg_return": -0.3091,
+    "avg_excess": -0.317,
+    "median_excess": -0.2422,
+    "hit_rate": 0.114
    }
   }
  },
@@ -17480,6 +17471,7 @@
   "MARU",
   "MCJ",
   "PBX",
+  "PDL",
   "RTWG",
   "SHPP",
   "SNOX",
@@ -17490,6 +17482,7 @@
  ],
  "suspect": [
   "AST",
-  "MBO"
+  "MBO",
+  "SAVE"
  ]
 }
