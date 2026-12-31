@@ -240,6 +240,66 @@
    "metrics_ahead": [],
    "guidance_change": "none_stated",
    "watchlist": false
+  },
+  {
+   "id": "9951331",
+   "time": "31 Dec 2026 12:30 PM",
+   "company": "Porvair",
+   "ticker": "PRV",
+   "headline": "Admission to Trading",
+   "url": "https://www.investegate.co.uk/announcement/rns/porvair--prv/admission-to-trading/9951331",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "9,152 ordinary shares of 2 pence each have been issued and admitted to trading as set out in the table below.",
+   "summary": "This is a routine administrative announcement regarding the admission to trading of 9,152 ordinary shares issued under Porvair's SAYE (Save As You Earn) Scheme between November and December 2026. The announcement contains no performance data, results commentary, or comparison to expectations. It is purely a regulatory filing notifying the market of share issuance and admission details.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9951332",
+   "time": "31 Dec 2026 12:30 PM",
+   "company": "Derwent London",
+   "ticker": "DLN",
+   "headline": "Admission to Trading",
+   "url": "https://www.investegate.co.uk/announcement/rns/derwent-london--dln/admission-to-trading/9951332",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Admission to Trading on a Regulated Market (PRM) sourcebook 1.6.4R, the Group notifies the market that the following shares have been admitted to trading pursuant to their allotment under the Derwent London Sharesave Plan 2018",
+   "summary": "This is a routine administrative notification of share admission to trading following allotment under the Derwent London Sharesave Plan 2018. 997 new ordinary shares of 5p were issued and admitted to trading on the London Stock Exchange. No financial results, performance metrics, or expectations are discussed in this announcement.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9951491",
+   "time": "31 Dec 2026 01:18 PM",
+   "company": "Helios Towers",
+   "ticker": "HTWS",
+   "headline": "Admission of Securities to Trading",
+   "url": "https://www.investegate.co.uk/announcement/rns/helios-towers--htws/admission-of-securities-to-trading/9951491",
+   "classification": "NO_GUIDANCE",
+   "confidence": "high",
+   "key_quote": "Notification of Admission of Further Securities to Trading - 68,231 Ordinary Shares admitted to satisfy conversions of US$180,000,000 Guaranteed Senior Unsecured Convertible Bonds due 2027",
+   "summary": "This is a regulatory announcement notifying the admission of 68,231 ordinary shares to trading on the London Stock Exchange following convertible bond conversions. The announcement contains no performance data, financial results, or comparison to expectations. It is purely a procedural notification of share issuance under a block admission dated 16 December 2026.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
+  },
+  {
+   "id": "9951526",
+   "time": "31 Dec 2026 01:36 PM",
+   "company": "Petra Diamonds Ltd.(DI)",
+   "ticker": "PDL",
+   "headline": "December 2026 coupon payment update",
+   "url": "https://www.investegate.co.uk/announcement/prn/petra-diamonds-ltd-di---pdl/december-2026-coupon-payment-update/9951526",
+   "classification": "BELOW",
+   "confidence": "high",
+   "key_quote": "will not be in a position to make the scheduled interest payment of approximately US$12 million",
+   "summary": "Petra Diamonds has announced it will not be able to make its scheduled December 2026 coupon payment of approximately US$12 million on its senior secured second lien notes due 2030. This represents a failure to meet financial obligations and indicates significant financial distress, well below any expectations for normal debt service.",
+   "metrics_ahead": [],
+   "guidance_change": "none_stated",
+   "watchlist": false
   }
  ],
  "dealings": [
@@ -312,6 +372,20 @@
    "shares": 1220,
    "price_per_share_gbp": 26.99,
    "total_value_gbp": 32926.8
+  },
+  {
+   "id": "9951432",
+   "time": "31 Dec 2026 01:00 PM",
+   "company": "IWG",
+   "ticker": "IWG",
+   "headline": "Director/PDMR Shareholding",
+   "url": "https://www.investegate.co.uk/announcement/rns/iwg--iwg/director-pdmr-shareholding/9951432",
+   "director_name": "Charlie Steel",
+   "role": "CFO",
+   "direction": "sell",
+   "shares": 19145,
+   "price_per_share_gbp": 2.142,
+   "total_value_gbp": 41009.59
   }
  ]
 }
