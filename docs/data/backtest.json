@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T22:51:51+00:00",
+ "generated": "2027-01-01T22:53:55+00:00",
  "benchmark": "^FTAS",
  "horizons": [
   "1d",
@@ -16,8 +16,18 @@
    "classification": "BELOW",
    "key_quote": "will not be in a position to make the scheduled interest payment of approximately US$12 million",
    "url": "https://www.investegate.co.uk/announcement/prn/petra-diamonds-ltd-di---pdl/december-2026-coupon-payment-update/9951526",
-   "returns": null,
-   "excess": null
+   "returns": {
+    "1d": 0.0,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   },
+   "excess": {
+    "1d": -0.0009,
+    "5d": null,
+    "1m": null,
+    "3m": null
+   }
   },
   {
    "id": "9948921",
@@ -229,13 +239,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/vaalco-energy-inc-di---egy/positive-drilling-update-in-c-te-d-ivoire/9939973",
    "returns": {
     "1d": 0.0282,
-    "5d": null,
+    "5d": 0.0563,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": 0.019,
-    "5d": null,
+    "5d": 0.0424,
     "1m": null,
     "3m": null
    }
@@ -250,13 +260,13 @@
    "url": "https://www.investegate.co.uk/announcement/rns/cellbxhealth-plc--clbx/year-end-update/9939965",
    "returns": {
     "1d": 0.0,
-    "5d": null,
+    "5d": 0.0,
     "1m": null,
     "3m": null
    },
    "excess": {
     "1d": -0.0092,
-    "5d": null,
+    "5d": -0.014,
     "1m": null,
     "3m": null
    }
@@ -5297,18 +5307,8 @@
    "classification": "BELOW",
    "key_quote": "Given the Company's liquidity position and the need to secure additional funding in the short to near term, the Board is continuing to evaluate alternative financing measures",
    "url": "https://www.investegate.co.uk/announcement/mfn/hydrogenpro-asa--0acl/hydrogenpro-asa-third-quarter-2026-results-/9873374",
-   "returns": {
-    "1d": -0.2692,
-    "5d": -0.3681,
-    "1m": null,
-    "3m": null
-   },
-   "excess": {
-    "1d": -0.2719,
-    "5d": -0.3314,
-    "1m": null,
-    "3m": null
-   }
+   "returns": null,
+   "excess": null
   },
   {
    "id": "9873221",
@@ -15028,18 +15028,8 @@
    "classification": "STRONGLY_AHEAD",
    "key_quote": "Strong growth, record recurring revenue and materially increased profitability",
    "url": "https://www.investegate.co.uk/announcement/rns/elecosoft-public-limited-company--elco/interim-results/9771533",
-   "returns": {
-    "1d": 0.0044,
-    "5d": 0.0022,
-    "1m": 0.0044,
-    "3m": null
-   },
-   "excess": {
-    "1d": 0.0077,
-    "5d": -0.0043,
-    "1m": 0.0057,
-    "3m": null
-   }
+   "returns": null,
+   "excess": null
   },
   {
    "id": "9769135",
@@ -17308,25 +17298,25 @@
  "summary": {
   "STRONGLY_AHEAD": {
    "1d": {
-    "n": 187,
-    "avg_return": 0.033,
-    "avg_excess": 0.0329,
-    "median_excess": 0.0207,
-    "hit_rate": 0.711
+    "n": 186,
+    "avg_return": 0.0331,
+    "avg_excess": 0.033,
+    "median_excess": 0.0213,
+    "hit_rate": 0.71
    },
    "5d": {
-    "n": 187,
-    "avg_return": 0.0307,
-    "avg_excess": 0.0306,
-    "median_excess": 0.0273,
-    "hit_rate": 0.631
+    "n": 186,
+    "avg_return": 0.0308,
+    "avg_excess": 0.0308,
+    "median_excess": 0.029,
+    "hit_rate": 0.634
    },
    "1m": {
-    "n": 171,
+    "n": 170,
     "avg_return": 0.0143,
     "avg_excess": 0.0119,
-    "median_excess": -0.0025,
-    "hit_rate": 0.497
+    "median_excess": -0.0039,
+    "hit_rate": 0.494
    },
    "3m": {
     "n": 74,
@@ -17345,8 +17335,8 @@
     "hit_rate": 0.568
    },
    "5d": {
-    "n": 363,
-    "avg_return": 0.0046,
+    "n": 365,
+    "avg_return": 0.0047,
     "avg_excess": 0.006,
     "median_excess": 0.004,
     "hit_rate": 0.523
@@ -17399,17 +17389,17 @@
   "BELOW": {
    "1d": {
     "n": 145,
-    "avg_return": -0.1455,
-    "avg_excess": -0.1459,
-    "median_excess": -0.0868,
+    "avg_return": -0.1436,
+    "avg_excess": -0.144,
+    "median_excess": -0.0864,
     "hit_rate": 0.172
    },
    "5d": {
-    "n": 141,
-    "avg_return": -0.1623,
-    "avg_excess": -0.1646,
-    "median_excess": -0.0984,
-    "hit_rate": 0.191
+    "n": 140,
+    "avg_return": -0.1608,
+    "avg_excess": -0.1635,
+    "median_excess": -0.0975,
+    "hit_rate": 0.193
    },
    "1m": {
     "n": 111,
@@ -17430,6 +17420,7 @@
  "missing": [
   "0A3M",
   "0ABD",
+  "0ACL",
   "0GFN",
   "0HDP",
   "0LN7",
@@ -17461,6 +17452,7 @@
   "AIRA",
   "ALH",
   "COOK",
+  "ELCO",
   "EMAN",
   "EQIP",
   "FNEWS",
@@ -17471,7 +17463,6 @@
   "MARU",
   "MCJ",
   "PBX",
-  "PDL",
   "RTWG",
   "SHPP",
   "SNOX",
